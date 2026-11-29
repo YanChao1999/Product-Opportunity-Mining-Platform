@@ -1,9 +1,9 @@
 # Product Opportunity Report
 
-- Scanned at: `2026-11-28T00:11:07.003175+00:00`
-- Raw signals: **298**
-- Opportunities: **50**
-- Sources: app_store=60, chrome_web_store=1, g2=2, github=45, google_play=2, hackernews=60, indie_hackers=2, product_hunt=3, stackexchange=15, steam=60, v2ex=48
+- Scanned at: `2026-11-29T00:11:55.913698+00:00`
+- Raw signals: **291**
+- Opportunities: **47**
+- Sources: app_store=60, chrome_web_store=1, g2=2, github=45, google_play=2, hackernews=60, indie_hackers=2, product_hunt=3, stackexchange=15, steam=60, v2ex=41
 
 > Ranking: geometric mean of **需求强度 × 竞争程度↓ × 开发难度↓ × 付费可能性 × 紧迫性 × 市场规模 × 变现速度** (+ hidden dims in JSON).
 
@@ -12,53 +12,50 @@
 | 1 | GapFinder AI: I wish there was a daily digest of unmet SaaS needs f... | devtools | 65.28 | 10.0 | 2.8 | 5.4 | 9.5 | 4.53 | 5.6 | 7.05 | 1 | `product_hunt` |
 | 2 | Looking for an alternative to HubSpot that doesn't force a sales suite | productivity | 64.45 | 10.0 | 2.8 | 5.4 | 9.0 | 4.46 | 4.8 | 7.05 | 1 | `g2` |
 | 3 | I wish there was a Chrome extension that batches LinkedIn outreach ... | general | 63.44 | 10.0 | 2.0 | 2.7 | 7.3 | 4.32 | 4.1 | 8.92 | 1 | `chrome_web_store` |
-| 4 | Suggest a resource | devtools | 62.7 | 10.0 | 2.0 | 3.6 | 7.1 | 4.23 | 4.7 | 6.3 | 1 | `github` |
+| 4 | Unmet need: issues / https / github / com / debpalash / voicestudio | devtools | 62.33 | 6.19 | 2.0 | 3.6 | 5.7 | 5.2 | 4.7 | 5.1 | 1 | `github` |
 | 5 | Why isn't there a lightweight alternative to Jira for 5-person teams? | general | 61.61 | 10.0 | 2.8 | 4.5 | 7.1 | 4.53 | 5.9 | 4.88 | 1 | `g2` |
-| 6 | Sim-thesis check: 10-store re-scrape, Steam claim tests, cross-stor... | gaming | 61.55 | 7.0 | 2.0 | 2.8 | 4.8 | 4.06 | 6.4 | 5.3 | 1 | `github` |
-| 7 | ReviewGap: Why isn't there an app that mines 1-star App Store revie... | devtools | 61.13 | 10.0 | 2.0 | 5.4 | 8.1 | 4.41 | 4.7 | 5.85 | 1 | `product_hunt` |
-| 8 | Looking for an alternative to manual competitor research before bui... | devtools | 61.09 | 10.0 | 4.4 | 5.4 | 9.5 | 4.34 | 4.7 | 7.05 | 1 | `indie_hackers` |
-| 9 | I wish there was a fully offline habit tracker without accounts on ... | gaming | 60.17 | 10.0 | 2.0 | 5.4 | 6.0 | 4.43 | 4.6 | 5.85 | 1 | `google_play` |
-| 10 | Somebody make a Chrome extension that turns 1-star reviews into a r... | general | 58.97 | 10.0 | 2.0 | 2.7 | 3.5 | 4.28 | 5.0 | 6.53 | 1 | `indie_hackers` |
-| 11 | Somebody make a family shared budget app that doesn't sell my data | fintech | 58.72 | 10.0 | 2.0 | 4.5 | 4.8 | 4.37 | 5.9 | 4.88 | 1 | `google_play` |
-| 12 | 求推荐: 怎么解决家庭超轻量的看电影/动画片需求 | general | 57.66 | 10.0 | 2.0 | 4.5 | 5.9 | 4.58 | 4.1 | 4.88 | 1 | `v2ex` |
-| 13 | Ask HN: Any courses/products by indie makers worth getting today? | devtools | 57.43 | 10.0 | 2.0 | 4.5 | 4.5 | 4.45 | 4.7 | 4.88 | 1 | `hackernews` |
-| 14 | 有没有年付 1000-1500 左右的机场，要稳 | ai | 57.42 | 10.0 | 2.0 | 5.4 | 4.3 | 4.57 | 4.9 | 4.65 | 1 | `v2ex` |
-| 15 | 2-3k 可以买到比较可以的相机吗 | mobile | 56.8 | 10.0 | 2.0 | 4.5 | 3.8 | 4.53 | 4.8 | 4.88 | 1 | `v2ex` |
-| 16 | Ask HN: If you had no limitations what would you build in AI? | ai | 56.52 | 10.0 | 2.0 | 5.4 | 4.3 | 4.42 | 4.9 | 4.65 | 1 | `hackernews` |
-| 17 | Ask HN: Its 2026 and there is still not good Email client for macOS... | ai | 56.47 | 10.0 | 2.0 | 5.4 | 4.3 | 4.38 | 4.9 | 4.65 | 1 | `hackernews` |
-| 18 | Ask HN: Security for the Small Developer | devtools | 56.11 | 10.0 | 2.0 | 5.4 | 4.5 | 4.25 | 4.7 | 4.65 | 1 | `hackernews` |
-| 19 | Ask HN: What's Going on with the Minecraft Rust Rewrite? (Horizon) | devtools | 56.09 | 9.59 | 2.0 | 4.5 | 4.5 | 4.21 | 4.7 | 4.88 | 1 | `hackernews` |
-| 20 | 把《死神 vs 火影 2.6》搬进浏览器，支持在线联机，欢迎试玩 | ai | 55.94 | 7.77 | 2.8 | 4.5 | 4.3 | 4.14 | 4.9 | 4.88 | 1 | `v2ex` |
-| 21 | IndieStack Audit: Somebody make a tool that rates idea competition ... | general | 55.72 | 10.0 | 2.8 | 4.5 | 3.5 | 4.46 | 5.0 | 4.88 | 1 | `product_hunt` |
-| 22 | [Feature request]: easy way to check for an app (via share menu) | devtools | 55.71 | 7.7 | 2.0 | 3.9 | 4.5 | 4.0 | 4.7 | 5.03 | 1 | `github` |
-| 23 | Pulsar 1.1：给 Mac 系统监控加上了时间回看，顺便汇报下最新的黑五优惠 | ai | 55.48 | 4.81 | 2.0 | 5.4 | 4.3 | 3.9 | 4.9 | 4.65 | 1 | `v2ex` |
-| 24 | feature request: Show progress feedback immediately after touching ... | ai | 55.48 | 7.06 | 2.0 | 5.4 | 4.3 | 5.41 | 4.9 | 4.65 | 1 | `github` |
-| 25 | Post successful CAT connection mode switching? | gaming | 55.41 | 9.34 | 2.0 | 2.7 | 3.6 | 4.23 | 4.6 | 5.33 | 1 | `github` |
-| 26 | Replace the custom emoji lookup link | devtools | 55.28 | 8.38 | 2.0 | 4.5 | 4.5 | 4.19 | 4.7 | 4.88 | 1 | `github` |
-| 27 | Part 4: improved RAG generator (do not merge yet) | gaming | 55.24 | 5.13 | 2.8 | 4.5 | 4.8 | 3.9 | 4.6 | 4.88 | 1 | `github` |
-| 28 | Feature Request: Quick Audio Selection and Floating Recording Controls | devtools | 54.98 | 7.17 | 2.0 | 3.7 | 4.5 | 4.0 | 4.7 | 5.08 | 1 | `github` |
-| 29 | [Feature] Show only a working indicator until the assistant answers | gaming | 54.84 | 8.16 | 2.0 | 5.4 | 3.6 | 4.0 | 4.6 | 4.65 | 1 | `github` |
-| 30 | Ask HN: Is a college degree still necessary for a programmer? | devtools | 54.8 | 10.0 | 2.0 | 6.6 | 4.5 | 4.38 | 5.6 | 4.35 | 1 | `hackernews` |
-| 31 | [Feature]: Add excalidraw file format support | ai | 54.78 | 7.91 | 2.0 | 5.4 | 4.3 | 4.11 | 4.9 | 4.65 | 1 | `github` |
-| 32 | Feature Request: Hide Specific Albums, Artists, and Tracks | devtools | 54.71 | 7.8 | 2.0 | 4.5 | 4.5 | 4.06 | 4.7 | 4.88 | 1 | `github` |
-| 33 | Ask HN: What Happened to Midjourney? | gaming | 54.67 | 9.39 | 2.0 | 4.5 | 3.6 | 4.21 | 4.6 | 4.88 | 1 | `hackernews` |
-| 34 | Show HN: OpenMessageBoard: a message board spec for people and AI a... | ai | 54.28 | 5.98 | 2.0 | 5.4 | 4.3 | 3.9 | 4.9 | 4.65 | 1 | `hackernews` |
-| 35 | [Feature Request] Add setting to disable drag-and-drop Split View w... | devtools | 53.98 | 5.56 | 2.0 | 4.5 | 4.5 | 5.2 | 4.7 | 4.88 | 1 | `github` |
-| 36 | [Feature] Adding Share as PDF feature | general | 53.9 | 6.41 | 2.0 | 4.5 | 3.5 | 5.2 | 4.1 | 4.88 | 1 | `github` |
-| 37 | Show HN: Free Temporary and Mock REST API for Front End Developers | devtools | 53.75 | 7.3 | 2.0 | 5.7 | 4.5 | 4.0 | 5.6 | 4.58 | 1 | `hackernews` |
-| 38 | Ask HN: If I broke prime factorization, who should I tell? | general | 53.67 | 8.98 | 2.0 | 4.5 | 3.5 | 4.31 | 4.1 | 4.88 | 1 | `hackernews` |
-| 39 | Ask HN: Best VPS Hosting in 2026? | general | 53.37 | 9.87 | 2.0 | 4.5 | 3.5 | 4.3 | 4.1 | 4.88 | 1 | `hackernews` |
-| 40 | Idea: add a "prototype/testing" mode to Playground to minimize addi... | gaming | 53.17 | 6.42 | 2.0 | 4.5 | 3.6 | 4.06 | 4.6 | 4.88 | 1 | `github` |
-| 41 | Alternative one for MTProto? | devtools | 53.03 | 7.94 | 2.0 | 4.5 | 4.5 | 4.11 | 4.7 | 4.88 | 1 | `github` |
-| 42 | Vector coefficients based on similarity | devtools | 53.02 | 8.11 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `stackexchange` |
-| 43 | [FEATURE] Allow apps to be rearranged in the ml4w dock (quickshell) | devtools | 52.87 | 7.93 | 2.0 | 5.4 | 4.5 | 4.0 | 4.7 | 4.65 | 1 | `github` |
-| 44 | Feature: Show FIR vs Non-FIR needs separately + toggle to hide flea... | gaming | 52.71 | 6.65 | 2.8 | 4.6 | 3.6 | 3.9 | 5.5 | 4.85 | 1 | `github` |
-| 45 | Reconstructing Tempo in Haskell for C Program Specialization | devtools | 52.41 | 5.37 | 2.0 | 4.5 | 4.5 | 3.9 | 4.7 | 4.88 | 1 | `hackernews` |
-| 46 | 一个把你几 k GitHub star 利用起来的工具 | devtools | 52.29 | 4.59 | 2.0 | 4.5 | 4.5 | 3.9 | 4.7 | 4.88 | 1 | `v2ex` |
-| 47 | 23 年裸辞开始钓鱼，现在做了一个没有广告的钓鱼社区小程序：收竿，公开钓点免登录可看，想找钓鱼的 V 友试试 | general | 51.63 | 6.62 | 2.0 | 4.5 | 3.5 | 4.0 | 4.1 | 4.88 | 1 | `v2ex` |
-| 48 | Feature request: show the fully resolved, merged YAML for a sandbox... | devtools | 51.62 | 8.31 | 2.0 | 6.3 | 4.5 | 4.14 | 4.7 | 4.42 | 1 | `github` |
-| 49 | Linux version? | general | 50.75 | 7.51 | 2.0 | 4.5 | 3.5 | 4.17 | 4.1 | 4.88 | 1 | `github` |
-| 50 | Making array indexing cheaper in purple gardens VM and JIT | general | 50.63 | 5.62 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `hackernews` |
+| 6 | ReviewGap: Why isn't there an app that mines 1-star App Store revie... | devtools | 61.13 | 10.0 | 2.0 | 5.4 | 8.1 | 4.41 | 4.7 | 5.85 | 1 | `product_hunt` |
+| 7 | Looking for an alternative to manual competitor research before bui... | devtools | 61.09 | 10.0 | 4.4 | 5.4 | 9.5 | 4.34 | 4.7 | 7.05 | 1 | `indie_hackers` |
+| 8 | I wish there was a fully offline habit tracker without accounts on ... | gaming | 60.17 | 10.0 | 2.0 | 5.4 | 6.0 | 4.43 | 4.6 | 5.85 | 1 | `google_play` |
+| 9 | Somebody make a Chrome extension that turns 1-star reviews into a r... | general | 58.97 | 10.0 | 2.0 | 2.7 | 3.5 | 4.28 | 5.0 | 6.53 | 1 | `indie_hackers` |
+| 10 | Somebody make a family shared budget app that doesn't sell my data | fintech | 58.72 | 10.0 | 2.0 | 4.5 | 4.8 | 4.37 | 5.9 | 4.88 | 1 | `google_play` |
+| 11 | Show HN: CircuitMill – web-based tool for PCB milling | devtools | 57.46 | 6.74 | 2.0 | 5.7 | 4.5 | 3.9 | 4.7 | 4.58 | 1 | `hackernews` |
+| 12 | Testnet miner economics: every paid session loses ~2.6 FLOP, there'... | fintech | 57.36 | 8.35 | 2.0 | 4.6 | 4.8 | 4.11 | 5.9 | 4.85 | 1 | `github` |
+| 13 | Ask HN: Any courses/products by indie makers worth getting today? | devtools | 56.71 | 10.0 | 2.0 | 4.5 | 4.5 | 4.46 | 4.7 | 4.88 | 1 | `hackernews` |
+| 14 | Ask HN: Its 2026 and there is still not good Email client for macOS... | ai | 56.47 | 10.0 | 2.0 | 5.4 | 4.3 | 4.38 | 4.9 | 4.65 | 1 | `hackernews` |
+| 15 | ChatGPT plugin: Podcast Search and Transcription | ai | 56.3 | 5.82 | 2.0 | 2.7 | 4.3 | 3.9 | 4.9 | 5.33 | 1 | `hackernews` |
+| 16 | Check if shops want their Tally stock listed online | productivity | 55.9 | 7.61 | 2.0 | 5.4 | 4.0 | 4.06 | 5.7 | 4.65 | 1 | `github` |
+| 17 | IndieStack Audit: Somebody make a tool that rates idea competition ... | general | 55.72 | 10.0 | 2.8 | 4.5 | 3.5 | 4.46 | 5.0 | 4.88 | 1 | `product_hunt` |
+| 18 | Show HN: GameFound – a catalogue of 375k games on Blazor Server and... | gaming | 55.44 | 6.51 | 2.0 | 5.4 | 4.8 | 3.9 | 4.6 | 4.65 | 1 | `hackernews` |
+| 19 | Ask HN: Security for the Small Developer | devtools | 55.39 | 10.0 | 2.0 | 5.4 | 4.5 | 4.25 | 4.7 | 4.65 | 1 | `hackernews` |
+| 20 | Ask HN: What's Going on with the Minecraft Rust Rewrite? (Horizon) | devtools | 55.28 | 9.65 | 2.0 | 4.5 | 4.5 | 4.21 | 4.7 | 4.88 | 1 | `hackernews` |
+| 21 | Part 4: improved RAG generator (do not merge yet) | gaming | 55.24 | 5.13 | 2.8 | 4.5 | 4.8 | 3.9 | 4.6 | 4.88 | 1 | `github` |
+| 22 | [Enhancement] Orion Undetectability | ai | 55.23 | 7.57 | 2.0 | 5.4 | 4.3 | 4.11 | 4.9 | 4.65 | 1 | `github` |
+| 23 | [Feature] Adding Share as PDF feature | general | 55.12 | 7.8 | 2.0 | 4.5 | 3.5 | 5.3 | 4.1 | 4.88 | 1 | `github` |
+| 24 | Feature Request: Filter out specific commands for OTEL Tracing | devtools | 55.1 | 9.47 | 2.0 | 4.5 | 4.5 | 4.26 | 5.6 | 4.88 | 1 | `github` |
+| 25 | Which city do you live in? | devtools | 54.6 | 7.57 | 2.0 | 4.5 | 4.5 | 4.11 | 4.7 | 4.88 | 1 | `hackernews` |
+| 26 | [FEATURE REQUEST] Add support for generating child devices in HA | devtools | 54.43 | 7.94 | 2.0 | 6.6 | 4.5 | 4.11 | 4.7 | 4.35 | 1 | `github` |
+| 27 | If you're doing Monte Carlo try Knuth LGC | gaming | 54.3 | 8.11 | 2.0 | 4.5 | 3.6 | 3.9 | 4.6 | 4.88 | 1 | `hackernews` |
+| 28 | [Feature Request] Improvements for controller binding UI | devtools | 54.24 | 7.28 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `github` |
+| 29 | Feature Request: OLED Mode | gaming | 53.98 | 6.5 | 2.0 | 3.7 | 3.6 | 4.0 | 4.6 | 5.08 | 1 | `github` |
+| 30 | 大哥们 有没有连锁咖啡的单品推荐 | general | 53.75 | 7.51 | 2.0 | 4.5 | 3.5 | 5.41 | 4.1 | 4.88 | 1 | `v2ex` |
+| 31 | feat: Announcement/mass mailing | ai | 53.36 | 7.18 | 2.0 | 5.4 | 4.3 | 4.06 | 4.9 | 4.65 | 1 | `github` |
+| 32 | Everything we know about a market connects to its deals | gaming | 53.34 | 5.45 | 2.0 | 5.4 | 3.6 | 3.9 | 5.5 | 4.65 | 1 | `github` |
+| 33 | enhancement(schematic): preview clear Reference and Value placement... | devtools | 53.31 | 7.48 | 2.0 | 5.5 | 4.5 | 4.0 | 4.7 | 4.62 | 1 | `github` |
+| 34 | 有没有比较稳定的日本节点的机场？ | general | 53.23 | 8.47 | 2.0 | 4.5 | 3.5 | 4.21 | 4.1 | 4.88 | 1 | `v2ex` |
+| 35 | Vector coefficients based on similarity | devtools | 53.02 | 8.11 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `stackexchange` |
+| 36 | Auto Create Incident on application Status page when a monitor(s) d... | devtools | 52.97 | 10.0 | 2.0 | 5.7 | 4.5 | 4.14 | 4.7 | 4.58 | 1 | `github` |
+| 37 | Prefill awareness: can LLMs tell when "their" message history has b... | gaming | 52.86 | 6.46 | 2.0 | 5.4 | 3.6 | 4.0 | 4.6 | 4.65 | 1 | `hackernews` |
+| 38 | Show HN: Receiving End Game that tries to simulate what singularity... | gaming | 52.67 | 6.08 | 2.0 | 4.5 | 3.6 | 3.9 | 4.6 | 4.88 | 1 | `hackernews` |
+| 39 | (Feature Request) Save conversion settings through app restarts | productivity | 52.57 | 6.82 | 2.0 | 4.5 | 4.0 | 4.06 | 4.8 | 4.88 | 1 | `github` |
+| 40 | [Feature]: Performance graph labels | general | 52.29 | 8.24 | 2.8 | 2.7 | 3.5 | 4.06 | 4.1 | 5.33 | 1 | `github` |
+| 41 | Zoom to or Pan to Points | devtools | 52.17 | 6.96 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `github` |
+| 42 | [Feature]: Add ProXDR Option. | general | 52.02 | 7.11 | 2.0 | 4.5 | 3.5 | 4.0 | 4.1 | 4.88 | 1 | `github` |
+| 43 | Feature request: static ip address | gaming | 51.74 | 5.13 | 2.0 | 4.5 | 3.6 | 3.9 | 4.6 | 4.88 | 1 | `github` |
+| 44 | Dare I say the most feature-complete auth library for Go? | general | 51.33 | 6.27 | 2.0 | 4.5 | 3.5 | 4.0 | 4.1 | 4.88 | 1 | `hackernews` |
+| 45 | "Self driving" Lidar domes now a status symbol in China, fakes for ... | general | 51.18 | 6.23 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `hackernews` |
+| 46 | 'Smart' Implants Are Driving Up Costs – Even When Patients Don't As... | general | 50.39 | 5.37 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `hackernews` |
+| 47 | [Feature Request] Channel Divinity: Destructive Wrath | general | 49.73 | 6.42 | 2.0 | 4.5 | 3.5 | 4.0 | 4.1 | 4.88 | 1 | `github` |
 
 ## All dimensions
 
@@ -94,23 +91,17 @@
 
 - [chrome_web_store] I wish there was a Chrome extension that batches LinkedIn outreach without getting banned (score=48, comments=15) — https://chromewebstore.google.com/
 
-### Suggest a resource
+### Unmet need: issues / https / github / com / debpalash / voicestudio
 
-1 signals across github. Top keywords: proton, pass, resource, suggest, name. Need-confidence=0.89.
+1 signals across github. Top keywords: feature, issues, https, github, com. Need-confidence=0.79.
 
-- [github] Suggest a resource (score=0, comments=8) — https://github.com/ethereum/ethereum-org-website/issues/19666
+- [github] [Feature] (score=0, comments=0) — https://github.com/debpalash/VoiceStudio/issues/4521
 
 ### Why isn't there a lightweight alternative to Jira for 5-person teams?
 
 1 signals across g2. Top keywords: why, isn, there, lightweight, alternative. Need-confidence=1.00.
 
 - [g2] Why isn't there a lightweight alternative to Jira for 5-person teams? (score=200, comments=65) — https://www.g2.com/
-
-### Sim-thesis check: 10-store re-scrape, Steam claim tests, cross-store comparison + timeline (2026-11-27)
-
-1 signals across github. Top keywords: store, claim, tests, froessell, sim. Need-confidence=0.59.
-
-- [github] Sim-thesis check: 10-store re-scrape, Steam claim tests, cross-store comparison + timeline (2026-11- (score=0, comments=2) — https://github.com/collectivewinca/anygame-data/pull/15
 
 ### ReviewGap: Why isn't there an app that mines 1-star App Store reviews for feature gaps?
 
@@ -142,35 +133,23 @@
 
 - [google_play] Somebody make a family shared budget app that doesn't sell my data (score=70, comments=22) — https://play.google.com/store/apps
 
-### 求推荐: 怎么解决家庭超轻量的看电影/动画片需求
+### Show HN: CircuitMill – web-based tool for PCB milling
 
-1 signals across v2ex. Top keywords: 求推荐, 怎么解决家庭超轻量的看电影, 动画片需求, 想付费, 小钱. Need-confidence=0.54.
+1 signals across hackernews. Top keywords: process, show, hn, circuitmill, web. Need-confidence=0.74.
 
-- [v2ex] 求推荐: 怎么解决家庭超轻量的看电影/动画片需求 (score=93, comments=93) — https://www.v2ex.com/t/1260279
+- [hackernews] Show HN: CircuitMill – web-based tool for PCB milling (score=1, comments=0) — https://circuitmill.com/en/
+
+### Testnet miner economics: every paid session loses ~2.6 FLOP, there's no supported pause, and no public offer index to compete on
+
+1 signals across github. Top keywords: miner, qwen, testnet, five, economics. Need-confidence=0.76.
+
+- [github] Testnet miner economics: every paid session loses ~2.6 FLOP, there's no supported pause, and no publ (score=0, comments=3) — https://github.com/flop-labs/network/issues/2012
 
 ### Ask HN: Any courses/products by indie makers worth getting today?
 
 1 signals across hackernews. Top keywords: any, courses, products, indie, ask. Need-confidence=0.68.
 
-- [hackernews] Ask HN: Any courses/products by indie makers worth getting today? (score=80, comments=39) — https://news.ycombinator.com/item?id=50656763
-
-### 有没有年付 1000-1500 左右的机场，要稳
-
-1 signals across v2ex. Top keywords: 有没有年付, 左右的机场, 要稳, 给老板用的, 奶昔. Need-confidence=0.48.
-
-- [v2ex] 有没有年付 1000-1500 左右的机场，要稳 (score=86, comments=86) — https://www.v2ex.com/t/1260223
-
-### 2-3k 可以买到比较可以的相机吗
-
-1 signals across v2ex. Top keywords: 可以买到比较可以的相机吗, 一直是手机拍照, 录视频, 不懂相机, 预算也不多. Need-confidence=0.48.
-
-- [v2ex] 2-3k 可以买到比较可以的相机吗 (score=64, comments=64) — https://www.v2ex.com/t/1260208
-
-### Ask HN: If you had no limitations what would you build in AI?
-
-1 signals across hackernews. Top keywords: know, ask, hn, limitations, what. Need-confidence=0.80.
-
-- [hackernews] Ask HN: If you had no limitations what would you build in AI? (score=11, comments=32) — https://news.ycombinator.com/item?id=50643310
+- [hackernews] Ask HN: Any courses/products by indie makers worth getting today? (score=82, comments=41) — https://news.ycombinator.com/item?id=50656763
 
 ### Ask HN: Its 2026 and there is still not good Email client for macOS. Why?
 
@@ -178,20 +157,38 @@
 
 - [hackernews] Ask HN: Its 2026 and there is still not good Email client for macOS. Why? (score=13, comments=23) — https://news.ycombinator.com/item?id=50630985
 
+### ChatGPT plugin: Podcast Search and Transcription
+
+1 signals across hackernews. Top keywords: chatgpt, plugin, podcast, search, transcription. Need-confidence=0.48.
+
+- [hackernews] ChatGPT plugin: Podcast Search and Transcription (score=2, comments=0) — https://chatgpt.com/plugins/plugin_asdk_app_6aecd9304b88819193ae95e7f9bcd92b
+
+### Check if shops want their Tally stock listed online
+
+1 signals across github. Top keywords: tally, stock, online, done, task. Need-confidence=0.70.
+
+- [github] Check if shops want their Tally stock listed online (score=0, comments=2) — https://github.com/topc-social/billmobi-tasks/issues/68
+
+### IndieStack Audit: Somebody make a tool that rates idea competition before you build
+
+1 signals across product_hunt. Top keywords: competition, build, indiestack, audit, somebody. Need-confidence=1.00.
+
+- [product_hunt] IndieStack Audit: Somebody make a tool that rates idea competition before you build (score=210, comments=41) — https://www.producthunt.com/
+
+### Show HN: GameFound – a catalogue of 375k games on Blazor Server and one VPS
+
+1 signals across hackernews. Top keywords: hn, blazor, server, one, show. Need-confidence=0.61.
+
+- [hackernews] Show HN: GameFound – a catalogue of 375k games on Blazor Server and one VPS (score=2, comments=0) — https://game-found.com/
+
 ### Ask HN: Security for the Small Developer
 
 1 signals across hackernews. Top keywords: things, myself, hours, ask, hn. Need-confidence=0.83.
 
-- [hackernews] Ask HN: Security for the Small Developer (score=10, comments=9) — https://news.ycombinator.com/item?id=50650947
+- [hackernews] Ask HN: Security for the Small Developer (score=12, comments=9) — https://news.ycombinator.com/item?id=50650947
 
 ### Ask HN: What's Going on with the Minecraft Rust Rewrite? (Horizon)
 
-1 signals across hackernews. Top keywords: horizon, rust, github, repo, ask. Need-confidence=0.75.
+1 signals across hackernews. Top keywords: horizon, rust, github, repo, ask. Need-confidence=0.76.
 
-- [hackernews] Ask HN: What's Going on with the Minecraft Rust Rewrite? (Horizon) (score=5, comments=7) — https://news.ycombinator.com/item?id=50660522
-
-### 把《死神 vs 火影 2.6》搬进浏览器，支持在线联机，欢迎试玩
-
-1 signals across v2ex. Top keywords: 死神, vs, 火影, 搬进浏览器, 支持在线联机. Need-confidence=0.52.
-
-- [v2ex] 把《死神 vs 火影 2.6》搬进浏览器，支持在线联机，欢迎试玩 (score=4, comments=4) — https://www.v2ex.com/t/1260447
+- [hackernews] Ask HN: What's Going on with the Minecraft Rust Rewrite? (Horizon) (score=6, comments=7) — https://news.ycombinator.com/item?id=50660522
