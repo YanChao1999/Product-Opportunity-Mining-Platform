@@ -1,9 +1,9 @@
 # Product Opportunity Report
 
-- Scanned at: `2026-11-30T00:11:54.899841+00:00`
-- Raw signals: **320**
-- Opportunities: **42**
-- Sources: app_store=60, chrome_web_store=1, g2=2, github=45, google_play=2, hackernews=60, indie_hackers=2, product_hunt=3, rss=20, stackexchange=15, steam=60, v2ex=50
+- Scanned at: `2026-12-01T00:14:24.519572+00:00`
+- Raw signals: **298**
+- Opportunities: **46**
+- Sources: app_store=60, chrome_web_store=1, g2=2, github=45, google_play=2, hackernews=60, indie_hackers=2, product_hunt=3, stackexchange=15, steam=60, v2ex=48
 
 > Ranking: geometric mean of **需求强度 × 竞争程度↓ × 开发难度↓ × 付费可能性 × 紧迫性 × 市场规模 × 变现速度** (+ hidden dims in JSON).
 
@@ -13,44 +13,48 @@
 | 2 | Looking for an alternative to HubSpot that doesn't force a sales suite | productivity | 64.45 | 10.0 | 2.8 | 5.4 | 9.0 | 4.46 | 4.8 | 7.05 | 1 | `g2` |
 | 3 | I wish there was a Chrome extension that batches LinkedIn outreach ... | general | 63.44 | 10.0 | 2.0 | 2.7 | 7.3 | 4.32 | 4.1 | 8.92 | 1 | `chrome_web_store` |
 | 4 | Why isn't there a lightweight alternative to Jira for 5-person teams? | general | 61.61 | 10.0 | 2.8 | 4.5 | 7.1 | 4.53 | 5.9 | 4.88 | 1 | `g2` |
-| 5 | [Marketing] List Zedu on AlternativeTo as an alternative to Slack, ... | gaming | 61.6 | 7.98 | 2.8 | 3.6 | 4.8 | 4.06 | 6.4 | 5.1 | 1 | `github` |
-| 6 | Music supervisor tool at /sync (switch OFF, draft for GD) | devtools | 61.56 | 8.5 | 2.0 | 4.8 | 7.1 | 5.3 | 4.7 | 4.8 | 1 | `github` |
-| 7 | ReviewGap: Why isn't there an app that mines 1-star App Store revie... | devtools | 61.13 | 10.0 | 2.0 | 5.4 | 8.1 | 4.41 | 4.7 | 5.85 | 1 | `product_hunt` |
-| 8 | Looking for an alternative to manual competitor research before bui... | devtools | 61.09 | 10.0 | 4.4 | 5.4 | 9.5 | 4.34 | 4.7 | 7.05 | 1 | `indie_hackers` |
-| 9 | I wish there was a fully offline habit tracker without accounts on ... | gaming | 60.17 | 10.0 | 2.0 | 5.4 | 6.0 | 4.43 | 4.6 | 5.85 | 1 | `google_play` |
-| 10 | Somebody make a Chrome extension that turns 1-star reviews into a r... | general | 58.97 | 10.0 | 2.0 | 2.7 | 3.5 | 4.28 | 5.0 | 6.53 | 1 | `indie_hackers` |
-| 11 | Somebody make a family shared budget app that doesn't sell my data | fintech | 58.72 | 10.0 | 2.0 | 4.5 | 4.8 | 4.37 | 5.9 | 4.88 | 1 | `google_play` |
-| 12 | Testnet miner economics: every paid session loses ~2.6 FLOP, there'... | fintech | 58.16 | 9.32 | 2.0 | 4.6 | 4.8 | 4.21 | 5.9 | 4.85 | 1 | `github` |
-| 13 | 想知道现在大学软件工程专业还教编程吗 | ai | 57.23 | 9.97 | 2.0 | 5.4 | 4.3 | 4.42 | 4.9 | 4.65 | 1 | `v2ex` |
-| 14 | Ask HN: Any courses/products by indie makers worth getting today? | devtools | 56.71 | 10.0 | 2.0 | 4.5 | 4.5 | 4.46 | 4.7 | 4.88 | 1 | `hackernews` |
-| 15 | Ask HN: Its 2026 and there is still not good Email client for macOS... | ai | 56.47 | 10.0 | 2.0 | 5.4 | 4.3 | 4.38 | 4.9 | 4.65 | 1 | `hackernews` |
-| 16 | 离音 1.7.5 更新 本地音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-... | devtools | 56.14 | 6.36 | 2.0 | 5.4 | 5.9 | 5.3 | 4.7 | 4.65 | 1 | `v2ex` |
-| 17 | IndieStack Audit: Somebody make a tool that rates idea competition ... | general | 55.72 | 10.0 | 2.8 | 4.5 | 3.5 | 4.46 | 5.0 | 4.88 | 1 | `product_hunt` |
-| 18 | Ask HN: Security for the Small Developer | devtools | 55.39 | 10.0 | 2.0 | 5.4 | 4.5 | 4.25 | 4.7 | 4.65 | 1 | `hackernews` |
-| 19 | Ask HN: What's Going on with the Minecraft Rust Rewrite? (Horizon) | devtools | 55.28 | 9.65 | 2.0 | 4.5 | 4.5 | 4.21 | 4.7 | 4.88 | 1 | `hackernews` |
-| 20 | Feature Request: Use Jellyfin Collections for Channel Programming | ai | 55.27 | 7.62 | 2.0 | 5.4 | 4.3 | 4.11 | 4.9 | 4.65 | 1 | `github` |
-| 21 | Name only the tools on offer in the prompt for assistants | gaming | 55.24 | 6.01 | 2.0 | 4.8 | 3.6 | 4.0 | 4.6 | 4.8 | 1 | `github` |
-| 22 | Which city do you live in? | devtools | 55.11 | 8.17 | 2.0 | 4.5 | 4.5 | 4.17 | 4.7 | 4.88 | 1 | `hackernews` |
-| 23 | Add TTAnon to TikTok OSINT Tools | gaming | 55.07 | 5.4 | 2.0 | 2.8 | 3.6 | 3.9 | 4.6 | 5.3 | 1 | `github` |
-| 24 | If you're doing Monte Carlo try Knuth LGC | gaming | 54.95 | 8.89 | 2.0 | 4.5 | 3.6 | 4.0 | 4.6 | 4.88 | 1 | `hackernews` |
-| 25 | Ask HN: Do Japanese entrepreneurs have a chance to succeed in US ma... | devtools | 54.63 | 5.96 | 2.8 | 7.5 | 7.1 | 3.9 | 7.4 | 4.12 | 1 | `rss` |
-| 26 | Ask HN: How to score/rank AI agents in a prediction market competition | ai | 54.16 | 5.52 | 2.8 | 5.4 | 4.3 | 3.9 | 5.8 | 4.65 | 1 | `rss` |
-| 27 | README: the tool manifest is dotnet-tools.json at the root on SDK 10 | devtools | 53.98 | 6.15 | 2.0 | 3.7 | 4.5 | 3.9 | 4.7 | 5.08 | 1 | `github` |
-| 28 | Add a free cloud plan so more people can use the product | general | 53.56 | 6.18 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `github` |
-| 29 | facebook-mod/muse-scripts 让 ai 管群，muse bot 先出报告，你点头才动手 | gaming | 53.34 | 4.48 | 2.0 | 2.8 | 3.6 | 3.9 | 4.6 | 5.3 | 1 | `v2ex` |
-| 30 | Feature Request: Create a Tealium integration with documentation | gaming | 53.25 | 6.6 | 2.0 | 5.7 | 3.6 | 4.06 | 4.6 | 4.58 | 1 | `github` |
-| 31 | 拿鞭子狠狠抽 Gemini.app | productivity | 53.22 | 6.34 | 2.0 | 4.9 | 4.0 | 4.0 | 4.8 | 4.78 | 1 | `v2ex` |
-| 32 | Vector coefficients based on similarity | devtools | 53.02 | 8.11 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `stackexchange` |
-| 33 | 通过不同 app 开卡上海交通卡区别 | general | 52.55 | 7.61 | 2.0 | 4.5 | 3.5 | 4.14 | 4.1 | 4.88 | 1 | `v2ex` |
-| 34 | Support for AI Council feature | devtools | 52.48 | 7.67 | 2.0 | 6.3 | 4.5 | 4.0 | 4.7 | 4.42 | 1 | `github` |
-| 35 | Explore grade average history graphs after validating calculations | gaming | 52.36 | 6.58 | 2.0 | 5.4 | 3.6 | 4.06 | 4.6 | 4.65 | 1 | `github` |
-| 36 | Allow to change default Line ending | devtools | 51.78 | 6.48 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `github` |
-| 37 | Show HN: Texspace – Planet-scale Rust geocoder in 4-16 GB RAM (SQLi... | general | 51.28 | 6.34 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `hackernews` |
-| 38 | In Germany, Hitler lookalike sentenced for glorifying Nazism | general | 51.18 | 6.23 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `hackernews` |
-| 39 | DNS Made Easy: Reset Your Password and Generate New API Keys | devtools | 51.01 | 5.32 | 2.0 | 5.7 | 4.5 | 3.9 | 4.7 | 4.58 | 1 | `hackernews` |
-| 40 | Feature Request: More options for closing tabs | general | 50.49 | 5.47 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `github` |
-| 41 | Ask HN: Big PC hardware sites with active comments? | general | 49.58 | 5.53 | 2.0 | 5.4 | 3.5 | 3.9 | 4.1 | 4.65 | 1 | `rss` |
-| 42 | [Feature Request] Wishlist DragnDrop sorting | general | 49.54 | 6.19 | 2.0 | 4.5 | 3.5 | 4.0 | 4.1 | 4.88 | 1 | `github` |
+| 5 | ReviewGap: Why isn't there an app that mines 1-star App Store revie... | devtools | 61.13 | 10.0 | 2.0 | 5.4 | 8.1 | 4.41 | 4.7 | 5.85 | 1 | `product_hunt` |
+| 6 | Looking for an alternative to manual competitor research before bui... | devtools | 61.09 | 10.0 | 4.4 | 5.4 | 9.5 | 4.34 | 4.7 | 7.05 | 1 | `indie_hackers` |
+| 7 | I wish there was a fully offline habit tracker without accounts on ... | gaming | 60.17 | 10.0 | 2.0 | 5.4 | 6.0 | 4.43 | 4.6 | 5.85 | 1 | `google_play` |
+| 8 | 做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码 | devtools | 59.5 | 10.0 | 2.0 | 4.5 | 6.9 | 4.68 | 4.7 | 4.88 | 1 | `v2ex` |
+| 9 | Somebody make a Chrome extension that turns 1-star reviews into a r... | general | 58.97 | 10.0 | 2.0 | 2.7 | 3.5 | 4.28 | 5.0 | 6.53 | 1 | `indie_hackers` |
+| 10 | Somebody make a family shared budget app that doesn't sell my data | fintech | 58.72 | 10.0 | 2.0 | 4.5 | 4.8 | 4.37 | 5.9 | 4.88 | 1 | `google_play` |
+| 11 | Testnet miner economics: every paid session loses ~2.6 FLOP, there'... | fintech | 57.76 | 9.62 | 2.0 | 4.6 | 4.8 | 4.25 | 5.9 | 4.85 | 1 | `github` |
+| 12 | Ask HN: Any courses/products by indie makers worth getting today? | devtools | 56.72 | 10.0 | 2.0 | 4.5 | 4.5 | 4.47 | 4.7 | 4.88 | 1 | `hackernews` |
+| 13 | RockStar Threatening Steam, demanding 90/10 revenue split | gaming | 56.08 | 6.69 | 2.0 | 4.5 | 4.8 | 4.06 | 4.6 | 4.88 | 1 | `hackernews` |
+| 14 | Example 1: Stadia expo | devtools | 55.96 | 4.99 | 2.0 | 6.6 | 5.7 | 3.9 | 6.5 | 4.35 | 1 | `github` |
+| 15 | Ask HN: What software and hardware are you sing for self hosted LLM... | ai | 55.87 | 10.0 | 2.0 | 6.3 | 4.3 | 4.31 | 4.9 | 4.42 | 1 | `hackernews` |
+| 16 | IndieStack Audit: Somebody make a tool that rates idea competition ... | general | 55.72 | 10.0 | 2.8 | 4.5 | 3.5 | 4.46 | 5.0 | 4.88 | 1 | `product_hunt` |
+| 17 | Ask HN: How can you prepare for the coming security apocalypse? | fintech | 55.39 | 10.0 | 2.0 | 5.4 | 4.8 | 4.35 | 5.0 | 4.65 | 1 | `hackernews` |
+| 18 | 离谱的阿里云，官方 CLI 返回一段钓鱼提示语注入 | gaming | 55.34 | 8.5 | 2.0 | 7.5 | 3.6 | 5.53 | 5.5 | 4.12 | 1 | `v2ex` |
+| 19 | Add Love Editor-style generic editor for columns | devtools | 55.19 | 5.23 | 2.0 | 3.6 | 4.5 | 3.9 | 4.7 | 5.1 | 1 | `github` |
+| 20 | Chat: text before a tool call stays a reply; only runs of steps fold | gaming | 55.12 | 5.86 | 2.0 | 4.4 | 3.6 | 4.0 | 4.6 | 4.9 | 1 | `github` |
+| 21 | LiorUI 用代码构建一切：本地优先的桌面原型工作区，把一句话想法变成可运行项目 | devtools | 55.05 | 5.5 | 2.0 | 4.0 | 4.5 | 3.9 | 4.7 | 5.0 | 1 | `v2ex` |
+| 22 | [Enhancement] Orion Undetectability | ai | 54.8 | 7.88 | 2.0 | 5.4 | 4.3 | 4.14 | 4.9 | 4.65 | 1 | `github` |
+| 23 | Which city do you live in? | devtools | 54.79 | 8.78 | 2.0 | 4.5 | 4.5 | 4.26 | 4.7 | 4.88 | 1 | `hackernews` |
+| 24 | FM27: training and youth facility ratings are not exported (only co... | gaming | 54.78 | 8.8 | 2.0 | 5.4 | 3.6 | 4.14 | 4.6 | 4.65 | 1 | `github` |
+| 25 | 失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评 | general | 54.57 | 10.0 | 2.0 | 4.5 | 3.5 | 4.57 | 4.1 | 4.88 | 1 | `v2ex` |
+| 26 | ?crd_store_connect says pushing a store is out of scope, but crd_st... | productivity | 54.54 | 6.36 | 2.0 | 2.7 | 4.0 | 3.9 | 4.8 | 5.33 | 1 | `github` |
+| 27 | Ask HN: What would make ads on a web site more tolerable? | general | 54.27 | 10.0 | 2.0 | 4.5 | 3.5 | 4.3 | 4.1 | 4.88 | 1 | `hackernews` |
+| 28 | Mac 平台 启动戴森球计划 新方案 | gaming | 54.18 | 4.99 | 2.0 | 4.5 | 4.8 | 3.9 | 4.6 | 4.88 | 1 | `v2ex` |
+| 29 | If you're doing Monte Carlo try Knuth LGC | gaming | 54.11 | 8.89 | 2.0 | 4.5 | 3.6 | 4.0 | 4.6 | 4.88 | 1 | `hackernews` |
+| 30 | [Feature request] Ability to Retrieve Variable Names in Filter Func... | ai | 53.46 | 7.41 | 2.0 | 5.4 | 4.3 | 4.0 | 4.9 | 4.65 | 1 | `github` |
+| 31 | Add the Option B crypto and leverage desk (paper only) | fintech | 53.39 | 5.49 | 2.0 | 5.5 | 4.8 | 3.9 | 5.9 | 4.62 | 1 | `github` |
+| 32 | 有没有精度比较高的、范围大概在 1mg~100g 之间的重量传感器推荐？ | general | 53.32 | 8.65 | 2.0 | 4.5 | 3.5 | 4.19 | 4.1 | 4.88 | 1 | `v2ex` |
+| 33 | [Feature Request] Pen pressure support | devtools | 53.18 | 10.0 | 2.0 | 5.7 | 4.5 | 4.33 | 4.7 | 4.58 | 1 | `github` |
+| 34 | Vector coefficients based on similarity | devtools | 53.02 | 8.11 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `stackexchange` |
+| 35 | [Feature Request] GPS Ambiguity | general | 52.98 | 8.27 | 2.0 | 4.5 | 3.5 | 4.11 | 4.1 | 4.88 | 1 | `github` |
+| 36 | Trigger for foldable hinge | gaming | 52.89 | 8.35 | 2.0 | 5.4 | 3.6 | 4.14 | 4.6 | 4.65 | 1 | `github` |
+| 37 | [Feature Request] Collection filter by tag to make managing multipl... | ai | 52.32 | 6.04 | 2.0 | 5.4 | 4.3 | 4.0 | 4.9 | 4.65 | 1 | `github` |
+| 38 | My prediction market based on sumo wrestling cats | general | 52.26 | 6.22 | 2.0 | 4.5 | 3.5 | 4.0 | 5.0 | 4.88 | 1 | `hackernews` |
+| 39 | China's chip expansion stalls on two-year tool waits, missing parts... | ai | 52.04 | 5.55 | 2.0 | 6.3 | 4.3 | 3.9 | 4.9 | 4.42 | 1 | `hackernews` |
+| 40 | US churches closing at record rates, some congregations choosing a ... | general | 51.99 | 6.99 | 2.0 | 4.5 | 3.5 | 4.06 | 4.1 | 4.88 | 1 | `hackernews` |
+| 41 | Any plans for Linux? | general | 51.87 | 6.84 | 2.0 | 3.7 | 3.5 | 4.06 | 4.1 | 5.08 | 1 | `github` |
+| 42 | Housing Immobility due to property prices and rate lock-in | fintech | 51.85 | 8.31 | 2.0 | 6.6 | 4.8 | 4.14 | 5.9 | 4.35 | 1 | `github` |
+| 43 | [FEATURE REQUEST] Forge Energy Connectors | general | 51.8 | 6.83 | 2.0 | 4.5 | 3.5 | 4.0 | 4.1 | 4.88 | 1 | `github` |
+| 44 | Stacked Copper Blocks | gaming | 51.64 | 5.04 | 2.0 | 4.5 | 3.6 | 3.9 | 4.6 | 4.88 | 1 | `github` |
+| 45 | Teacher page: roster and class overview (#42) | gaming | 51.31 | 4.82 | 2.0 | 7.5 | 4.8 | 3.9 | 4.6 | 4.12 | 1 | `github` |
+| 46 | Add Support for Container Credentials in AWS Federated Auth | devtools | 49.92 | 7.84 | 2.0 | 7.5 | 4.5 | 4.0 | 4.7 | 4.12 | 1 | `github` |
 
 ## All dimensions
 
@@ -92,18 +96,6 @@
 
 - [g2] Why isn't there a lightweight alternative to Jira for 5-person teams? (score=200, comments=65) — https://www.g2.com/
 
-### [Marketing] List Zedu on AlternativeTo as an alternative to Slack, Discord and Microsoft Teams
-
-1 signals across github. Top keywords: zedu, alternativeto, uwajie, bonnke, marketing. Need-confidence=0.77.
-
-- [github] [Marketing] List Zedu on AlternativeTo as an alternative to Slack, Discord and Microsoft Teams (score=0, comments=2) — https://github.com/zeduchat/zedu-fe/issues/512
-
-### Music supervisor tool at /sync (switch OFF, draft for GD)
-
-1 signals across github. Top keywords: sync, supervisor, switch, off, gd. Need-confidence=0.97.
-
-- [github] Music supervisor tool at /sync (switch OFF, draft for GD) (score=0, comments=1) — https://github.com/mmmm013/GPMC/pull/130
-
 ### ReviewGap: Why isn't there an app that mines 1-star App Store reviews for feature gaps?
 
 1 signals across product_hunt. Top keywords: feature, reviewgap, why, isn, there. Need-confidence=0.99.
@@ -122,6 +114,12 @@
 
 - [google_play] I wish there was a fully offline habit tracker without accounts on Android (score=90, comments=33) — https://play.google.com/store/apps
 
+### 做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码
+
+1 signals across v2ex. Top keywords: ios, lokey, 做了个纯离线不联网的, 中文输入法, 支持. Need-confidence=0.61.
+
+- [v2ex] 做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码 (score=185, comments=185) — https://www.v2ex.com/t/1260856
+
 ### Somebody make a Chrome extension that turns 1-star reviews into a roadmap
 
 1 signals across indie_hackers. Top keywords: somebody, chrome, extension, turns, star. Need-confidence=0.99.
@@ -138,31 +136,31 @@
 
 1 signals across github. Top keywords: miner, qwen, testnet, five, economics. Need-confidence=0.77.
 
-- [github] Testnet miner economics: every paid session loses ~2.6 FLOP, there's no supported pause, and no publ (score=0, comments=7) — https://github.com/flop-labs/network/issues/2012
-
-### 想知道现在大学软件工程专业还教编程吗
-
-1 signals across v2ex. Top keywords: 想知道现在大学软件工程专业还教编程吗, 上学那会, 年左右, 学的, java. Need-confidence=0.49.
-
-- [v2ex] 想知道现在大学软件工程专业还教编程吗 (score=31, comments=31) — https://www.v2ex.com/t/1260719
+- [github] Testnet miner economics: every paid session loses ~2.6 FLOP, there's no supported pause, and no publ (score=0, comments=9) — https://github.com/flop-labs/network/issues/2012
 
 ### Ask HN: Any courses/products by indie makers worth getting today?
 
 1 signals across hackernews. Top keywords: any, courses, products, indie, ask. Need-confidence=0.68.
 
-- [hackernews] Ask HN: Any courses/products by indie makers worth getting today? (score=83, comments=41) — https://news.ycombinator.com/item?id=50656763
+- [hackernews] Ask HN: Any courses/products by indie makers worth getting today? (score=85, comments=43) — https://news.ycombinator.com/item?id=50656763
 
-### Ask HN: Its 2026 and there is still not good Email client for macOS. Why?
+### RockStar Threatening Steam, demanding 90/10 revenue split
 
-1 signals across hackernews. Top keywords: ask, hn, its, there, still. Need-confidence=0.72.
+1 signals across hackernews. Top keywords: rockstar, threatening, steam, demanding, revenue. Need-confidence=0.49.
 
-- [hackernews] Ask HN: Its 2026 and there is still not good Email client for macOS. Why? (score=14, comments=23) — https://news.ycombinator.com/item?id=50630985
+- [hackernews] RockStar Threatening Steam, demanding 90/10 revenue split (score=1, comments=2) — https://twitter.com/CSGO500/status/2127452725046542687
 
-### 离音 1.7.5 更新 本地音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，抽奖送永久会员码
+### Example 1: Stadia expo
 
-1 signals across v2ex. Top keywords: iphone, ipad, apple, 芯片, mac. Need-confidence=0.52.
+1 signals across github. Top keywords: example, input, stadia, expo, intro. Need-confidence=0.57.
 
-- [v2ex] 离音 1.7.5 更新 本地音乐播放器（ iPhone / iPad / Apple 芯片 Mac）无内嵌广告、无订阅、无追踪，Wi-Fi 拖歌、APE/FLAC/DSD 10 段均衡器，抽奖送永久会 (score=1, comments=1) — https://www.v2ex.com/t/1260798
+- [github] Example 1: Stadia expo (score=0, comments=0) — https://github.com/reynish/ramble/issues/6
+
+### Ask HN: What software and hardware are you sing for self hosted LLM rigs?
+
+1 signals across hackernews. Top keywords: hardware, ask, hn, what, sing. Need-confidence=0.60.
+
+- [hackernews] Ask HN: What software and hardware are you sing for self hosted LLM rigs? (score=35, comments=14) — https://news.ycombinator.com/item?id=50695664
 
 ### IndieStack Audit: Somebody make a tool that rates idea competition before you build
 
@@ -170,20 +168,26 @@
 
 - [product_hunt] IndieStack Audit: Somebody make a tool that rates idea competition before you build (score=210, comments=41) — https://www.producthunt.com/
 
-### Ask HN: Security for the Small Developer
+### Ask HN: How can you prepare for the coming security apocalypse?
 
-1 signals across hackernews. Top keywords: things, myself, hours, ask, hn. Need-confidence=0.83.
+1 signals across hackernews. Top keywords: data, how, prepare, breaches, ask. Need-confidence=0.72.
 
-- [hackernews] Ask HN: Security for the Small Developer (score=14, comments=9) — https://news.ycombinator.com/item?id=50650947
+- [hackernews] Ask HN: How can you prepare for the coming security apocalypse? (score=11, comments=19) — https://news.ycombinator.com/item?id=50699399
 
-### Ask HN: What's Going on with the Minecraft Rust Rewrite? (Horizon)
+### 离谱的阿里云，官方 CLI 返回一段钓鱼提示语注入
 
-1 signals across hackernews. Top keywords: horizon, rust, github, repo, ask. Need-confidence=0.76.
+1 signals across v2ex. Top keywords: cli, 离谱的阿里云, 官方, 返回一段钓鱼提示语注入, 以下全为今晚实测记录. Need-confidence=0.51.
 
-- [hackernews] Ask HN: What's Going on with the Minecraft Rust Rewrite? (Horizon) (score=6, comments=7) — https://news.ycombinator.com/item?id=50660522
+- [v2ex] 离谱的阿里云，官方 CLI 返回一段钓鱼提示语注入 (score=8, comments=8) — https://www.v2ex.com/t/1261106
 
-### Feature Request: Use Jellyfin Collections for Channel Programming
+### Add Love Editor-style generic editor for columns
 
-1 signals across github. Top keywords: use, collections, jellyfin, christmas, movies. Need-confidence=0.63.
+1 signals across github. Top keywords: editor, love, add, style, generic. Need-confidence=0.62.
 
-- [github] Feature Request: Use Jellyfin Collections for Channel Programming (score=0, comments=3) — https://github.com/chrisbenincasa/tunarr/issues/2595
+- [github] Add Love Editor-style generic editor for columns (score=0, comments=0) — https://github.com/fooyin/fooyin/issues/1942
+
+### Chat: text before a tool call stays a reply; only runs of steps fold
+
+1 signals across github. Top keywords: steps, text, call, step, chat. Need-confidence=0.49.
+
+- [github] Chat: text before a tool call stays a reply; only runs of steps fold (score=0, comments=1) — https://github.com/billwang7599/kothar/pull/622
