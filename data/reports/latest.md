@@ -1,9 +1,9 @@
 # Product Opportunity Report
 
-- Scanned at: `2026-12-02T19:30:15.552110+00:00`
-- Raw signals: **282**
-- Opportunities: **34**
-- Sources: app_store=60, chrome_web_store=1, g2=2, github=30, google_play=2, hackernews=60, indie_hackers=2, product_hunt=3, stackexchange=15, steam=60, v2ex=47
+- Scanned at: `2026-12-03T23:03:51.707687+00:00`
+- Raw signals: **293**
+- Opportunities: **40**
+- Sources: app_store=60, chrome_web_store=1, g2=2, github=45, google_play=2, hackernews=60, indie_hackers=2, product_hunt=3, stackexchange=15, steam=60, v2ex=43
 
 > Ranking: geometric mean of **需求强度 × 竞争程度↓ × 开发难度↓ × 付费可能性 × 紧迫性 × 市场规模 × 变现速度** (+ hidden dims in JSON).
 
@@ -13,36 +13,42 @@
 | 2 | Looking for an alternative to HubSpot that doesn't force a sales suite | productivity | 64.45 | 10.0 | 2.8 | 5.4 | 9.0 | 4.46 | 4.8 | 7.05 | 1 | `g2` |
 | 3 | I wish there was a Chrome extension that batches LinkedIn outreach ... | general | 63.44 | 10.0 | 2.0 | 2.7 | 7.3 | 4.32 | 4.1 | 8.92 | 1 | `chrome_web_store` |
 | 4 | Why isn't there a lightweight alternative to Jira for 5-person teams? | general | 61.61 | 10.0 | 2.8 | 4.5 | 7.1 | 4.53 | 5.9 | 4.88 | 1 | `g2` |
-| 5 | ReviewGap: Why isn't there an app that mines 1-star App Store revie... | devtools | 61.13 | 10.0 | 2.0 | 5.4 | 8.1 | 4.41 | 4.7 | 5.85 | 1 | `product_hunt` |
-| 6 | Looking for an alternative to manual competitor research before bui... | devtools | 61.09 | 10.0 | 4.4 | 5.4 | 9.5 | 4.34 | 4.7 | 7.05 | 1 | `indie_hackers` |
-| 7 | I wish there was a fully offline habit tracker without accounts on ... | gaming | 60.17 | 10.0 | 2.0 | 5.4 | 6.0 | 4.43 | 4.6 | 5.85 | 1 | `google_play` |
-| 8 | 资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？ | fintech | 60.1 | 10.0 | 2.0 | 3.7 | 7.2 | 4.58 | 5.0 | 5.08 | 1 | `v2ex` |
+| 5 | Ask HN: Freelance Programmers – Where are you pivoting? | ai | 61.58 | 7.39 | 2.0 | 3.6 | 5.7 | 4.06 | 4.9 | 7.5 | 1 | `hackernews` |
+| 6 | ReviewGap: Why isn't there an app that mines 1-star App Store revie... | devtools | 61.13 | 10.0 | 2.0 | 5.4 | 8.1 | 4.41 | 4.7 | 5.85 | 1 | `product_hunt` |
+| 7 | Looking for an alternative to manual competitor research before bui... | devtools | 61.09 | 10.0 | 4.4 | 5.4 | 9.5 | 4.34 | 4.7 | 7.05 | 1 | `indie_hackers` |
+| 8 | I wish there was a fully offline habit tracker without accounts on ... | gaming | 60.17 | 10.0 | 2.0 | 5.4 | 6.0 | 4.43 | 4.6 | 5.85 | 1 | `google_play` |
 | 9 | Somebody make a Chrome extension that turns 1-star reviews into a r... | general | 58.97 | 10.0 | 2.0 | 2.7 | 3.5 | 4.28 | 5.0 | 6.53 | 1 | `indie_hackers` |
 | 10 | Somebody make a family shared budget app that doesn't sell my data | fintech | 58.72 | 10.0 | 2.0 | 4.5 | 4.8 | 4.37 | 5.9 | 4.88 | 1 | `google_play` |
-| 11 | Did social media kill personal spaces on the internet? | devtools | 58.22 | 10.0 | 2.0 | 5.4 | 4.5 | 4.34 | 4.7 | 4.65 | 1 | `hackernews` |
-| 12 | Ask HN: Who wants to be hired? (December 2026) | devtools | 58.03 | 10.0 | 2.0 | 5.4 | 4.5 | 4.79 | 4.7 | 4.65 | 1 | `hackernews` |
-| 13 | [送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点 | devtools | 57.91 | 10.0 | 2.0 | 5.7 | 6.9 | 4.63 | 4.7 | 4.58 | 1 | `v2ex` |
-| 14 | IndieStack Audit: Somebody make a tool that rates idea competition ... | general | 55.72 | 10.0 | 2.8 | 4.5 | 3.5 | 4.46 | 5.0 | 4.88 | 1 | `product_hunt` |
-| 15 | fix(opencode): retire stale shared bindings before native requests | gaming | 55.36 | 6.9 | 2.0 | 5.4 | 3.6 | 3.9 | 4.6 | 4.65 | 1 | `github` |
-| 16 | Ask HN: What software and hardware are you sing for self hosted LLM... | ai | 55.21 | 10.0 | 2.0 | 6.3 | 4.3 | 4.35 | 4.9 | 4.42 | 1 | `hackernews` |
-| 17 | Show HN: OpenBridge (WIP) – Local Python Tool for AI Controls on TV... | ai | 54.85 | 7.25 | 2.0 | 5.4 | 4.3 | 4.0 | 4.9 | 4.65 | 1 | `hackernews` |
-| 18 | Show HN: Diffusion-interface – an agent skill for refining content ... | ai | 54.57 | 5.88 | 2.0 | 4.5 | 4.3 | 3.9 | 4.9 | 4.88 | 1 | `hackernews` |
-| 19 | ?crd_store_connect says pushing a store is out of scope, but crd_st... | productivity | 54.54 | 6.36 | 2.0 | 2.7 | 4.0 | 3.9 | 4.8 | 5.33 | 1 | `github` |
-| 20 | 把之前很素的 iOS 小组件重写了 3 套样式，分享下我的小工具「上次」2.2 | ai | 54.52 | 8.2 | 2.0 | 6.3 | 4.3 | 4.14 | 4.9 | 4.42 | 1 | `v2ex` |
-| 21 | Unmet need: restart / sanderis / feature / request / requested / ci... | devtools | 53.71 | 8.85 | 2.0 | 4.5 | 4.5 | 4.17 | 4.7 | 4.88 | 1 | `github` |
-| 22 | [Feature Request] Chroma features | productivity | 53.55 | 7.11 | 2.0 | 4.5 | 4.0 | 4.0 | 4.8 | 4.88 | 1 | `github` |
-| 23 | Ask HN: What would make ads on a web site more tolerable? | general | 53.51 | 10.0 | 2.0 | 4.5 | 3.5 | 4.36 | 4.1 | 4.88 | 1 | `hackernews` |
-| 24 | 兄弟们，有代充过的吗，靠谱吗？ | general | 53.07 | 8.3 | 2.0 | 4.5 | 3.5 | 4.17 | 4.1 | 4.88 | 1 | `v2ex` |
-| 25 | Vector coefficients based on similarity | devtools | 53.02 | 8.11 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `stackexchange` |
-| 26 | Amazon's Trainium3SR, Trainium4, Graviton5, and Nitro v7 Explained | ai | 52.97 | 5.32 | 2.0 | 5.4 | 4.3 | 3.9 | 4.9 | 4.65 | 1 | `hackernews` |
-| 27 | Feature Request: Set Alarms via Interval | devtools | 52.15 | 6.93 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `github` |
-| 28 | Feature Request: CLI command to check participants in a specific room | devtools | 52.04 | 5.02 | 2.0 | 4.5 | 4.5 | 3.9 | 4.7 | 4.88 | 1 | `github` |
-| 29 | Ask HN: How do independent engineers make a living from open-source... | devtools | 51.58 | 10.0 | 2.0 | 9.0 | 4.5 | 4.39 | 4.7 | 3.75 | 1 | `hackernews` |
-| 30 | It feels that there's an oddly missing pole standing for affirmativ... | general | 51.22 | 6.27 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `hackernews` |
-| 31 | fix(tool-calling): keep <think> inside tool-call arguments and in p... | gaming | 51.19 | 7.38 | 2.0 | 6.3 | 3.6 | 4.17 | 4.6 | 4.42 | 1 | `github` |
-| 32 | Don't personalize words suggestions | general | 50.58 | 7.44 | 2.0 | 4.5 | 3.5 | 4.06 | 4.1 | 4.88 | 1 | `github` |
-| 33 | Find My Spotify Wrapped Twin | general | 50.43 | 5.41 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `hackernews` |
-| 34 | 中兴 U30 Pro（MU5353 / B07 系统）常规方法开不了 ADB，请问新版固件是不是封了接口？ | general | 49.84 | 4.84 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `v2ex` |
+| 11 | 现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？ | ai | 58.13 | 10.0 | 2.0 | 5.4 | 4.3 | 4.58 | 4.9 | 4.65 | 1 | `v2ex` |
+| 12 | Did social media kill personal spaces on the internet? | devtools | 57.59 | 10.0 | 2.0 | 5.4 | 4.5 | 4.34 | 4.7 | 4.65 | 1 | `hackernews` |
+| 13 | Ask HN: Who wants to be hired? (December 2026) | devtools | 57.36 | 10.0 | 2.0 | 5.4 | 4.5 | 4.85 | 4.7 | 4.65 | 1 | `hackernews` |
+| 14 | [Feature Request] Add button Force Update | ai | 57.25 | 6.88 | 2.0 | 3.6 | 4.3 | 4.11 | 4.9 | 6.3 | 1 | `github` |
+| 15 | [Feature]: Multilingual UI support | general | 56.56 | 9.97 | 2.0 | 2.7 | 3.5 | 4.17 | 4.1 | 5.33 | 1 | `github` |
+| 16 | IndieStack Audit: Somebody make a tool that rates idea competition ... | general | 55.72 | 10.0 | 2.8 | 4.5 | 3.5 | 4.46 | 5.0 | 4.88 | 1 | `product_hunt` |
+| 17 | [FEATURE] Let start_session set the auto-compact window for the new... | gaming | 55.66 | 6.81 | 2.0 | 3.6 | 3.6 | 3.9 | 4.6 | 5.1 | 1 | `github` |
+| 18 | Ask HN: What are you using for an IDE these days? | gaming | 55.54 | 9.84 | 2.0 | 5.4 | 3.6 | 4.23 | 4.6 | 4.65 | 1 | `hackernews` |
+| 19 | Discussion: Unifying MCU Debug’s VS Code experience and contributing | devtools | 55.04 | 6.7 | 2.8 | 5.4 | 4.5 | 3.9 | 4.7 | 4.65 | 1 | `github` |
+| 20 | Unmet need: 是否要离婚 / 需要老哥的指点 / 结婚多年了 / 之前非常相爱 / 但是后面由于有了孩子 / 老人帮忙带孩子... | general | 54.84 | 10.0 | 2.0 | 4.5 | 3.5 | 4.83 | 4.1 | 4.88 | 1 | `v2ex` |
+| 21 | Suggestion: Auto run and payout function | gaming | 54.65 | 8.43 | 2.0 | 6.3 | 3.6 | 4.17 | 5.5 | 4.42 | 1 | `github` |
+| 22 | Ask HN: What side-projects have helped you land a job? | mobile | 54.34 | 8.44 | 2.0 | 4.5 | 3.8 | 4.0 | 4.8 | 4.88 | 1 | `hackernews` |
+| 23 | Show HN: Ulvium – a coding agent with an account number instead of ... | ai | 54.3 | 5.61 | 2.0 | 4.5 | 4.3 | 3.9 | 4.9 | 4.88 | 1 | `hackernews` |
+| 24 | Create Web Page Audit Tool (Reaper Scrapper) | gaming | 53.92 | 7.2 | 2.0 | 4.9 | 3.6 | 5.3 | 4.6 | 4.78 | 1 | `github` |
+| 25 | Ask HN: What would make ads on a web site more tolerable? | general | 53.53 | 10.0 | 2.0 | 4.5 | 3.5 | 4.38 | 4.1 | 4.88 | 1 | `hackernews` |
+| 26 | Ask HN: Claude Opus 5.5 keeps rejecting formalizing Epicurus' god, ... | general | 53.52 | 8.14 | 2.0 | 4.5 | 3.5 | 4.0 | 4.1 | 4.88 | 1 | `hackernews` |
+| 27 | 求推荐支持 IPv6 防火墙的有线路由 | general | 53.34 | 8.57 | 2.0 | 4.5 | 3.5 | 4.25 | 4.1 | 4.88 | 1 | `v2ex` |
+| 28 | Ask HN: In your experience, does life have a way of working itself ... | general | 53.06 | 8.34 | 2.0 | 4.5 | 3.5 | 4.14 | 4.1 | 4.88 | 1 | `hackernews` |
+| 29 | Vector coefficients based on similarity | devtools | 53.02 | 8.11 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `stackexchange` |
+| 30 | [Feature Request] Add date information in the image builds | devtools | 52.88 | 6.23 | 2.0 | 4.5 | 4.5 | 5.3 | 4.7 | 4.88 | 1 | `github` |
+| 31 | Ask HN: What if all banking records vanished worldwide? | fintech | 52.66 | 8.81 | 2.0 | 7.2 | 4.8 | 4.11 | 5.9 | 4.2 | 1 | `hackernews` |
+| 32 | A self-hosting compiler and bare-metal OS, written entirely in Java... | general | 52.3 | 5.63 | 2.0 | 2.7 | 3.5 | 3.9 | 4.1 | 5.33 | 1 | `hackernews` |
+| 33 | Champion: Merge-Risk Hold Digest | ai | 51.64 | 4.79 | 2.0 | 5.5 | 4.3 | 3.9 | 5.8 | 4.62 | 1 | `github` |
+| 34 | Feature Request: add no-build = true next to the supply-chain freez... | devtools | 51.34 | 6.28 | 2.0 | 7.5 | 4.5 | 5.2 | 4.7 | 4.12 | 1 | `github` |
+| 35 | Ask HN: How do independent engineers make a living from open-source... | devtools | 51.04 | 10.0 | 2.0 | 9.0 | 4.5 | 4.41 | 4.7 | 3.75 | 1 | `hackernews` |
+| 36 | Vector API to add support for FP16 in JDK 28 | devtools | 51.03 | 5.34 | 2.0 | 5.7 | 4.5 | 3.9 | 4.7 | 4.58 | 1 | `hackernews` |
+| 37 | Offline watermark remover on an M1 Mac (UNet++ + 2D lattice and LaMa) | general | 50.94 | 5.96 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `hackernews` |
+| 38 | [Super Productivity] Perfect. | general | 50.61 | 7.74 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `app_store` |
+| 39 | Organic frigate finder: keep it as a page or delete it? | general | 50.59 | 5.58 | 2.0 | 4.5 | 3.5 | 3.9 | 4.1 | 4.88 | 1 | `github` |
+| 40 | feature request: be able to override sourceFilter | general | 50.54 | 7.31 | 2.0 | 4.5 | 3.5 | 4.11 | 4.1 | 4.88 | 1 | `github` |
 
 ## All dimensions
 
@@ -84,6 +90,12 @@
 
 - [g2] Why isn't there a lightweight alternative to Jira for 5-person teams? (score=200, comments=65) — https://www.g2.com/
 
+### Ask HN: Freelance Programmers – Where are you pivoting?
+
+1 signals across hackernews. Top keywords: where, pivoting, ask, hn, freelance. Need-confidence=0.53.
+
+- [hackernews] Ask HN: Freelance Programmers – Where are you pivoting? (score=4, comments=2) — https://news.ycombinator.com/item?id=50748198
+
 ### ReviewGap: Why isn't there an app that mines 1-star App Store reviews for feature gaps?
 
 1 signals across product_hunt. Top keywords: feature, reviewgap, why, isn, there. Need-confidence=0.99.
@@ -102,12 +114,6 @@
 
 - [google_play] I wish there was a fully offline habit tracker without accounts on Android (score=90, comments=33) — https://play.google.com/store/apps
 
-### 资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？
-
-1 signals across v2ex. Top keywords: 资产太分散每次都要翻好几个, 自己写了个本地资产管理工具, 想请教下大家做这个有意义吗, rt, 最近断断续续写了个开源的个人资产管理工具. Need-confidence=0.78.
-
-- [v2ex] 资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？ (score=94, comments=94) — https://www.v2ex.com/t/1261435
-
 ### Somebody make a Chrome extension that turns 1-star reviews into a roadmap
 
 1 signals across indie_hackers. Top keywords: somebody, chrome, extension, turns, star. Need-confidence=0.99.
@@ -120,23 +126,35 @@
 
 - [google_play] Somebody make a family shared budget app that doesn't sell my data (score=70, comments=22) — https://play.google.com/store/apps
 
+### 现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？
+
+1 signals across v2ex. Top keywords: 失业, 现在失业人数这么多, 有没有想法大家失业的组建个团队, 去碰瓷点中大型项目吗, 投了大半个月简历了. Need-confidence=0.77.
+
+- [v2ex] 现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？ (score=93, comments=93) — https://www.v2ex.com/t/1261828
+
 ### Did social media kill personal spaces on the internet?
 
 1 signals across hackernews. Top keywords: personal, social, media, kill, spaces. Need-confidence=0.74.
 
-- [hackernews] Did social media kill personal spaces on the internet? (score=12, comments=18) — https://news.ycombinator.com/item?id=50721503
+- [hackernews] Did social media kill personal spaces on the internet? (score=13, comments=18) — https://news.ycombinator.com/item?id=50721503
 
 ### Ask HN: Who wants to be hired? (December 2026)
 
-1 signals across hackernews. Top keywords: looking, please, pre, code, ask. Need-confidence=0.84.
+1 signals across hackernews. Top keywords: looking, please, pre, code, ask. Need-confidence=0.85.
 
-- [hackernews] Ask HN: Who wants to be hired? (December 2026) (score=34, comments=369) — https://news.ycombinator.com/item?id=50716605
+- [hackernews] Ask HN: Who wants to be hired? (December 2026) (score=111, comments=567) — https://news.ycombinator.com/item?id=50716605
 
-### [送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点
+### [Feature Request] Add button Force Update
 
-1 signals across v2ex. Top keywords: emby, vidzer, android, 送码, nas. Need-confidence=0.54.
+1 signals across github. Top keywords: update, force, template, feature, request. Need-confidence=0.49.
 
-- [v2ex] [送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点 (score=125, comments=125) — https://www.v2ex.com/t/1261517
+- [github] [Feature Request] Add button Force Update  (score=0, comments=3) — https://github.com/pharo-project/pharo-launcher/issues/697
+
+### [Feature]: Multilingual UI support
+
+1 signals across github. Top keywords: feature, ui, interface, english, multilingual. Need-confidence=0.94.
+
+- [github] [Feature]: Multilingual UI support (score=1, comments=5) — https://github.com/Crosstalk-Solutions/project-nomad/issues/1398
 
 ### IndieStack Audit: Somebody make a tool that rates idea competition before you build
 
@@ -144,38 +162,26 @@
 
 - [product_hunt] IndieStack Audit: Somebody make a tool that rates idea competition before you build (score=210, comments=41) — https://www.producthunt.com/
 
-### fix(opencode): retire stale shared bindings before native requests
+### [FEATURE] Let start_session set the auto-compact window for the new session
 
-1 signals across github. Top keywords: opencode, retire, stale, shared, bindings. Need-confidence=0.92.
+1 signals across github. Top keywords: session, feature, let, start, set. Need-confidence=0.90.
 
-- [github] fix(opencode): retire stale shared bindings before native requests (score=0, comments=0) — https://github.com/TsinbeiLabs/paseo/pull/1
+- [github] [FEATURE] Let start_session set the auto-compact window for the new session (score=0, comments=0) — https://github.com/anthropics/claude-code/issues/113868
 
-### Ask HN: What software and hardware are you sing for self hosted LLM rigs?
+### Ask HN: What are you using for an IDE these days?
 
-1 signals across hackernews. Top keywords: hardware, ask, hn, what, sing. Need-confidence=0.60.
+1 signals across hackernews. Top keywords: now, grok, ask, hn, what. Need-confidence=0.77.
 
-- [hackernews] Ask HN: What software and hardware are you sing for self hosted LLM rigs? (score=38, comments=19) — https://news.ycombinator.com/item?id=50695664
+- [hackernews] Ask HN: What are you using for an IDE these days? (score=6, comments=8) — https://news.ycombinator.com/item?id=50752017
 
-### Show HN: OpenBridge (WIP) – Local Python Tool for AI Controls on TV and Watch
+### Discussion: Unifying MCU Debug’s VS Code experience and contributing
 
-1 signals across hackernews. Top keywords: show, hn, openbridge, wip, local. Need-confidence=0.63.
+1 signals across github. Top keywords: debug, mcu, vs, code, experience. Need-confidence=0.88.
 
-- [hackernews] Show HN: OpenBridge (WIP) – Local Python Tool for AI Controls on TV and Watch (score=2, comments=1) — https://github.com/toskaman/openbridge
+- [github] Discussion: Unifying MCU Debug’s VS Code experience and contributing (score=0, comments=0) — https://github.com/mcu-debug/mcu-debug/issues/11
 
-### Show HN: Diffusion-interface – an agent skill for refining content iteratively
+### Unmet need: 是否要离婚 / 需要老哥的指点 / 结婚多年了 / 之前非常相爱 / 但是后面由于有了孩子 / 老人帮忙带孩子引发了很多家庭矛盾
 
-1 signals across hackernews. Top keywords: show, hn, diffusion, interface, agent. Need-confidence=0.58.
+1 signals across v2ex. Top keywords: 是否要离婚, 需要老哥的指点, 结婚多年了, 之前非常相爱, 但是后面由于有了孩子. Need-confidence=0.63.
 
-- [hackernews] Show HN: Diffusion-interface – an agent skill for refining content iteratively (score=1, comments=0) — https://kikkupico.github.io/diffusion-interface/
-
-### ?crd_store_connect says pushing a store is out of scope, but crd_store_push() exists
-
-1 signals across github. Top keywords: store, crd, connect, says, pushing. Need-confidence=0.82.
-
-- [github] ?crd_store_connect says pushing a store is out of scope, but crd_store_push() exists (score=0, comments=0) — https://github.com/NewGraphEnvironment/cred/issues/74
-
-### 把之前很素的 iOS 小组件重写了 3 套样式，分享下我的小工具「上次」2.2
-
-1 signals across v2ex. Top keywords: 上次, ios, 把之前很素的, 小组件重写了, 套样式. Need-confidence=0.60.
-
-- [v2ex] 把之前很素的 iOS 小组件重写了 3 套样式，分享下我的小工具「上次」2.2 (score=4, comments=4) — https://www.v2ex.com/t/1261734
+- [v2ex] 是否要离婚 (score=489, comments=489) — https://www.v2ex.com/t/1261774
