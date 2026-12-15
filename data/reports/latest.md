@@ -1,64 +1,64 @@
 # Product Opportunity Report
 
-- Scanned at: `2026-12-14T11:49:51.682726+00:00`
-- Raw signals: **296**
+- Scanned at: `2026-12-15T17:51:04.405726+00:00`
+- Raw signals: **299**
 - Opportunities: **50**
-- Sources: app_store=60, chrome_web_store=1, g2=2, github=45, google_play=2, hackernews=60, indie_hackers=2, product_hunt=3, stackexchange=15, steam=60, v2ex=46
+- Sources: app_store=60, chrome_web_store=1, g2=2, github=45, google_play=2, hackernews=60, indie_hackers=2, product_hunt=3, stackexchange=15, steam=60, v2ex=49
 
 > Ranking: geometric mean of **需求强度 × 竞争程度↓ × 开发难度↓ × 付费可能性 × 紧迫性 × 市场规模 × 变现速度** (+ hidden dims in JSON).
 
 | Rank | Opportunity | Category | Score | 需求 | 竞争 | 难度 | 付费 | 紧迫 | 市场 | 变现 | Signals | Sources |
 | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| 1 | Ask HN: Why doesn't Anthropic ship a software factory? | general | 65.95 | 10.0 | 2.0 | 3.6 | 8.5 | 4.64 | 5.9 | 6.3 | 1 | `hackernews` |
-| 2 | GapFinder AI: I wish there was a daily digest of unmet SaaS needs f... | devtools | 65.28 | 10.0 | 2.8 | 5.4 | 9.5 | 4.53 | 5.6 | 7.05 | 1 | `product_hunt` |
-| 3 | Looking for an alternative to HubSpot that doesn't force a sales suite | productivity | 64.45 | 10.0 | 2.8 | 5.4 | 9.0 | 4.46 | 4.8 | 7.05 | 1 | `g2` |
-| 4 | I wish there was a Chrome extension that batches LinkedIn outreach ... | general | 63.44 | 10.0 | 2.0 | 2.7 | 7.3 | 4.32 | 4.1 | 8.92 | 1 | `chrome_web_store` |
-| 5 | [送码][macOS] iShot 又要续订阅了，自己做了个截图录屏工具 PokoShot：一个 App 替代 iShot + Sni... | ai | 62.13 | 10.0 | 2.0 | 5.4 | 8.1 | 4.58 | 4.9 | 4.65 | 1 | `v2ex` |
-| 6 | Why isn't there a lightweight alternative to Jira for 5-person teams? | general | 61.61 | 10.0 | 2.8 | 4.5 | 7.1 | 4.53 | 5.9 | 4.88 | 1 | `g2` |
-| 7 | ReviewGap: Why isn't there an app that mines 1-star App Store revie... | devtools | 61.13 | 10.0 | 2.0 | 5.4 | 8.1 | 4.41 | 4.7 | 5.85 | 1 | `product_hunt` |
-| 8 | Looking for an alternative to manual competitor research before bui... | devtools | 61.09 | 10.0 | 4.4 | 5.4 | 9.5 | 4.34 | 4.7 | 7.05 | 1 | `indie_hackers` |
-| 9 | Empty market-news item renders an empty body and a lone arrow (revi... | ai | 60.29 | 6.87 | 2.0 | 3.7 | 4.3 | 4.0 | 5.8 | 6.28 | 1 | `github` |
+| 1 | App Request: PubCraft – An Open-Source Microsoft Publisher Alternative | gaming | 65.98 | 9.77 | 2.0 | 2.0 | 6.2 | 4.17 | 4.6 | 7.9 | 1 | `github` |
+| 2 | Ask HN: Why doesn't Anthropic ship a software factory? | general | 65.95 | 10.0 | 2.0 | 3.6 | 8.5 | 4.64 | 5.9 | 6.3 | 1 | `hackernews` |
+| 3 | GapFinder AI: I wish there was a daily digest of unmet SaaS needs f... | devtools | 65.28 | 10.0 | 2.8 | 5.4 | 9.5 | 4.53 | 5.6 | 7.05 | 1 | `product_hunt` |
+| 4 | Looking for an alternative to HubSpot that doesn't force a sales suite | productivity | 64.45 | 10.0 | 2.8 | 5.4 | 9.0 | 4.46 | 4.8 | 7.05 | 1 | `g2` |
+| 5 | I wish there was a Chrome extension that batches LinkedIn outreach ... | general | 63.44 | 10.0 | 2.0 | 2.7 | 7.3 | 4.32 | 4.1 | 8.92 | 1 | `chrome_web_store` |
+| 6 | Tracking: Review and re-review queue for Dave | gaming | 61.69 | 10.0 | 2.0 | 3.7 | 4.8 | 4.27 | 5.5 | 5.08 | 1 | `github` |
+| 7 | Why isn't there a lightweight alternative to Jira for 5-person teams? | general | 61.61 | 10.0 | 2.8 | 4.5 | 7.1 | 4.53 | 5.9 | 4.88 | 1 | `g2` |
+| 8 | ReviewGap: Why isn't there an app that mines 1-star App Store revie... | devtools | 61.13 | 10.0 | 2.0 | 5.4 | 8.1 | 4.41 | 4.7 | 5.85 | 1 | `product_hunt` |
+| 9 | Looking for an alternative to manual competitor research before bui... | devtools | 61.09 | 10.0 | 4.4 | 5.4 | 9.5 | 4.34 | 4.7 | 7.05 | 1 | `indie_hackers` |
 | 10 | I wish there was a fully offline habit tracker without accounts on ... | gaming | 60.17 | 10.0 | 2.0 | 5.4 | 6.0 | 4.43 | 4.6 | 5.85 | 1 | `google_play` |
-| 11 | Somebody make a Chrome extension that turns 1-star reviews into a r... | general | 58.97 | 10.0 | 2.0 | 2.7 | 3.5 | 4.28 | 5.0 | 6.53 | 1 | `indie_hackers` |
-| 12 | Tell HN: I Did Sales at Cursor, MongoDB, Rubrik – AMA | general | 58.77 | 10.0 | 2.0 | 4.5 | 7.1 | 4.39 | 5.0 | 4.88 | 1 | `hackernews` |
-| 13 | Somebody make a family shared budget app that doesn't sell my data | fintech | 58.72 | 10.0 | 2.0 | 4.5 | 4.8 | 4.37 | 5.9 | 4.88 | 1 | `google_play` |
-| 14 | stdlib: terminal module (colour, styles, size, prompts, progress) | gaming | 57.92 | 10.0 | 2.0 | 5.4 | 3.6 | 4.47 | 4.6 | 4.65 | 1 | `github` |
-| 15 | Ask HN: What are your favorite niche books? | ai | 57.71 | 10.0 | 2.0 | 5.4 | 4.3 | 4.84 | 4.9 | 4.65 | 1 | `hackernews` |
-| 16 | Ask HN: Is learning a waste of time? | productivity | 57.25 | 10.0 | 2.0 | 6.6 | 4.0 | 6.22 | 5.7 | 4.35 | 1 | `hackernews` |
-| 17 | Ask HN: Would knowing the interview process upfront change where yo... | ai | 57.16 | 10.0 | 2.0 | 5.4 | 4.3 | 4.35 | 4.9 | 4.65 | 1 | `hackernews` |
-| 18 | GOLD AI ELITE: isolated admin, TRON, trade ledger and VIP access fo... | fintech | 57.07 | 8.71 | 2.0 | 5.7 | 4.8 | 4.19 | 5.0 | 4.58 | 1 | `github` |
-| 19 | 纳指回撤 17% 后，定投和一次性买入怎么选？｜老倔驴分享 | ai | 56.94 | 10.0 | 2.8 | 5.4 | 4.3 | 4.65 | 4.9 | 4.65 | 1 | `v2ex` |
-| 20 | Ask HN: I'm burned out | gaming | 56.81 | 10.0 | 2.8 | 5.4 | 3.6 | 4.87 | 5.5 | 4.65 | 1 | `hackernews` |
-| 21 | Ask HN: Were you notified by DoorDash about its 274M-account data b... | ai | 56.81 | 10.0 | 2.0 | 5.4 | 4.3 | 4.68 | 4.9 | 4.65 | 1 | `hackernews` |
-| 22 | Ask HN: Technical books for learning AI? | ai | 56.79 | 10.0 | 2.0 | 5.4 | 4.3 | 4.66 | 4.9 | 4.65 | 1 | `hackernews` |
-| 23 | Feature request: user-defined external tools menu | gaming | 56.56 | 8.13 | 2.0 | 3.6 | 3.6 | 4.06 | 4.6 | 5.1 | 1 | `github` |
-| 24 | [Bug 0.8.4]: #exec statements are disregarded, cause exceptions, ha... | gaming | 56.26 | 8.68 | 2.0 | 2.7 | 3.6 | 5.47 | 4.6 | 5.33 | 1 | `github` |
-| 25 | One-shot fifteen minute game creation as an AI benchmark | gaming | 55.87 | 10.0 | 2.0 | 5.4 | 3.6 | 4.38 | 4.6 | 4.65 | 1 | `hackernews` |
-| 26 | feature request: support tool to instrument existing windows 10 .ex... | devtools | 55.82 | 8.18 | 2.0 | 5.4 | 5.7 | 4.06 | 4.7 | 4.65 | 1 | `github` |
-| 27 | IndieStack Audit: Somebody make a tool that rates idea competition ... | general | 55.72 | 10.0 | 2.8 | 4.5 | 3.5 | 4.46 | 5.0 | 4.88 | 1 | `product_hunt` |
-| 28 | Ask HN: How unsafe are old devices? | gaming | 55.59 | 10.0 | 2.0 | 4.5 | 3.6 | 4.51 | 4.6 | 4.88 | 1 | `hackernews` |
-| 29 | Dark Mode for HN (Request) | gaming | 55.52 | 10.0 | 2.0 | 4.5 | 3.6 | 4.64 | 4.6 | 4.88 | 1 | `hackernews` |
-| 30 | graphql-orm-ai: a failed run can be retried after a consequential t... | ai | 55.31 | 5.98 | 2.0 | 5.4 | 4.3 | 3.9 | 4.9 | 4.65 | 1 | `github` |
-| 31 | I've made a lightweight SHA-256 implementation in C | devtools | 55.11 | 8.57 | 2.0 | 5.4 | 4.5 | 4.17 | 4.7 | 4.65 | 1 | `hackernews` |
-| 32 | Ask HN: What are you working on? (December 2026) | general | 54.95 | 10.0 | 2.0 | 4.5 | 3.5 | 4.94 | 4.1 | 4.88 | 1 | `hackernews` |
-| 33 | Agents.md? Time for Hackers.md | ai | 54.78 | 6.1 | 2.0 | 4.5 | 4.3 | 3.9 | 4.9 | 4.88 | 1 | `hackernews` |
-| 34 | 这个月杠杆赚了 32.1W 刀，怎么运回国难住我了，特来请教 | general | 54.64 | 10.0 | 2.0 | 4.5 | 3.5 | 4.64 | 4.1 | 4.88 | 1 | `v2ex` |
-| 35 | ubs-swift.sh unbound sdk under set -u plus stale test_shell_tool_ar... | gaming | 54.45 | 6.84 | 2.0 | 5.4 | 3.6 | 5.2 | 4.6 | 4.65 | 1 | `github` |
-| 36 | Plus 掉订阅这事，质保口径比价格重要 | ai | 54.41 | 5.18 | 2.0 | 5.4 | 5.7 | 3.9 | 4.9 | 4.65 | 1 | `v2ex` |
-| 37 | 大佬们来自荐一下自己开发应用 | general | 54.39 | 10.0 | 2.0 | 4.5 | 3.5 | 4.41 | 4.1 | 4.88 | 1 | `v2ex` |
-| 38 | 快过年了，新的一年大家有什么心愿吗都 | general | 54.2 | 9.82 | 2.0 | 4.5 | 3.5 | 4.33 | 4.1 | 4.88 | 1 | `v2ex` |
-| 39 | 从结构生物学博士到 AI 创业，我想解决一个困扰了我十多年的问题 | ai | 54.17 | 4.59 | 2.0 | 5.4 | 4.3 | 5.2 | 4.9 | 4.65 | 1 | `v2ex` |
-| 40 | Feature request: continuous display-brightness slider in FrameWork | gaming | 54.06 | 6.19 | 2.0 | 6.3 | 4.8 | 4.0 | 4.6 | 4.42 | 1 | `github` |
-| 41 | [开源] 一个跨平台游影音记录平台 Playlog：自动记录、分析个人游戏、电影、音乐和 APP 的使用轨迹 | gaming | 54.04 | 4.87 | 2.0 | 4.5 | 4.8 | 3.9 | 4.6 | 4.88 | 1 | `v2ex` |
-| 42 | 天冷了，已经被静电电出阴影了。 | general | 53.5 | 8.86 | 2.0 | 4.5 | 3.5 | 4.23 | 4.1 | 4.88 | 1 | `v2ex` |
-| 43 | [Microsoft To Do] Used to work well | ai | 53.18 | 6.24 | 2.0 | 5.4 | 4.3 | 3.9 | 4.9 | 4.65 | 1 | `app_store` |
-| 44 | Vector coefficients based on similarity | devtools | 53.02 | 8.11 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `stackexchange` |
-| 45 | Show HN: Claude Code that calls you, with local speech and no API key | devtools | 52.92 | 6.59 | 2.0 | 5.7 | 4.5 | 3.9 | 4.7 | 4.58 | 1 | `hackernews` |
-| 46 | Show HN: Shipcard – Audit social link cards from built HTML (no bro... | devtools | 52.67 | 5.43 | 2.0 | 5.4 | 4.5 | 3.9 | 4.7 | 4.65 | 1 | `hackernews` |
-| 47 | agent-sandbox: document reading GitHub from the sandbox | productivity | 52.59 | 6.83 | 2.0 | 6.6 | 4.0 | 3.9 | 4.8 | 4.35 | 1 | `github` |
-| 48 | 用 SGLang 跑 GLM-5.3-Flash，偶尔想了快 39 万 token 还不停，怎么排查？ | ai | 52.44 | 4.84 | 2.0 | 5.4 | 4.3 | 3.9 | 4.9 | 4.65 | 1 | `v2ex` |
-| 49 | Epic: v0.5.6 release: Automation engine + agent-run node | gaming | 52.39 | 5.67 | 2.0 | 6.3 | 3.6 | 3.9 | 5.5 | 4.42 | 1 | `github` |
-| 50 | Inventor rides DIY electric hoverboard over city and through river ... | devtools | 52.37 | 5.33 | 2.0 | 4.5 | 4.5 | 3.9 | 4.7 | 4.88 | 1 | `hackernews` |
+| 11 | Ask HN: Why is there no open, agent-native phone OS yet? | devtools | 59.1 | 9.44 | 2.0 | 3.7 | 4.5 | 5.53 | 4.7 | 5.08 | 1 | `hackernews` |
+| 12 | Somebody make a Chrome extension that turns 1-star reviews into a r... | general | 58.97 | 10.0 | 2.0 | 2.7 | 3.5 | 4.28 | 5.0 | 6.53 | 1 | `indie_hackers` |
+| 13 | Tell HN: I Did Sales at Cursor, MongoDB, Rubrik – AMA | general | 58.79 | 10.0 | 2.0 | 4.5 | 7.1 | 4.4 | 5.0 | 4.88 | 1 | `hackernews` |
+| 14 | Somebody make a family shared budget app that doesn't sell my data | fintech | 58.72 | 10.0 | 2.0 | 4.5 | 4.8 | 4.37 | 5.9 | 4.88 | 1 | `google_play` |
+| 15 | Show HN: Entrpy – Social Memory for AI | devtools | 58.32 | 6.83 | 2.0 | 4.6 | 4.5 | 3.9 | 4.7 | 4.85 | 1 | `hackernews` |
+| 16 | Ask HN: How do I stop getting dumber | ai | 58.23 | 10.0 | 2.0 | 5.4 | 4.3 | 4.67 | 4.9 | 4.65 | 1 | `hackernews` |
+| 17 | 求推荐：支持 MCP / API 访问的记账工具（给 Agent 当记账后端） | fintech | 58.04 | 8.78 | 2.0 | 4.9 | 6.2 | 4.17 | 5.0 | 4.78 | 1 | `v2ex` |
+| 18 | chore: update claude-code to version 2.1.347 | gaming | 57.9 | 4.92 | 2.8 | 4.0 | 6.2 | 3.9 | 5.5 | 5.0 | 1 | `github` |
+| 19 | [Done! - Happy Productivity] Widget is Paid | ai | 57.53 | 6.8 | 2.0 | 3.6 | 5.7 | 3.9 | 4.9 | 6.3 | 1 | `app_store` |
+| 20 | Show HN: Shared context across Gemini, Claude, ChatGPT (web and GUI... | ai | 57.47 | 7.02 | 2.0 | 4.5 | 4.3 | 4.0 | 4.9 | 4.88 | 1 | `hackernews` |
+| 21 | GOLD AI ELITE: isolated admin, TRON, trade ledger and VIP access fo... | fintech | 57.35 | 9.05 | 2.0 | 5.7 | 4.8 | 4.23 | 5.0 | 4.58 | 1 | `github` |
+| 22 | Ask HN: What are you doing for home NAS? | ai | 57.24 | 10.0 | 2.0 | 5.4 | 4.3 | 4.42 | 4.9 | 4.65 | 1 | `hackernews` |
+| 23 | Ask HN: What are your favorite niche books? | ai | 56.99 | 10.0 | 2.0 | 5.4 | 4.3 | 4.85 | 4.9 | 4.65 | 1 | `hackernews` |
+| 24 | Option to disable Copilot generating description for commits | devtools | 56.82 | 8.31 | 2.0 | 3.6 | 4.5 | 4.06 | 4.7 | 5.1 | 1 | `github` |
+| 25 | Ask HN: Technical books for learning AI? | ai | 56.79 | 10.0 | 2.0 | 5.4 | 4.3 | 4.66 | 4.9 | 4.65 | 1 | `hackernews` |
+| 26 | Android side controller support | gaming | 56.51 | 8.33 | 2.0 | 5.4 | 4.8 | 4.17 | 4.6 | 4.65 | 1 | `github` |
+| 27 | 第一次美国之旅：Pause 两周来到大洋彼岸（附开销明细 | ai | 56.36 | 6.59 | 2.0 | 5.4 | 4.3 | 5.3 | 4.9 | 4.65 | 1 | `v2ex` |
+| 28 | Profiting from Uber with GPS Spoofing | ai | 55.73 | 8.2 | 2.0 | 5.4 | 4.3 | 4.14 | 4.9 | 4.65 | 1 | `hackernews` |
+| 29 | IndieStack Audit: Somebody make a tool that rates idea competition ... | general | 55.72 | 10.0 | 2.8 | 4.5 | 3.5 | 4.46 | 5.0 | 4.88 | 1 | `product_hunt` |
+| 30 | Account picker: let the web-only research helper use a spare account | gaming | 55.43 | 7.7 | 2.0 | 5.4 | 3.6 | 4.0 | 4.6 | 4.65 | 1 | `github` |
+| 31 | Ask HN: Alternatives to cost-surging DreamHost | ai | 55.42 | 9.44 | 2.0 | 6.3 | 4.3 | 4.21 | 4.9 | 4.42 | 1 | `hackernews` |
+| 32 | Could an LLM trained on pre-1626 data invent calculus? | devtools | 55.22 | 6.72 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `hackernews` |
+| 33 | Ask HN: What are you working on? (December 2026) | general | 54.98 | 10.0 | 2.0 | 4.5 | 3.5 | 4.97 | 4.1 | 4.88 | 1 | `hackernews` |
+| 34 | ChatGPT Agentic usage and chat limits are now unified in a single p... | ai | 54.98 | 5.63 | 2.0 | 4.5 | 4.3 | 3.9 | 4.9 | 4.88 | 1 | `hackernews` |
+| 35 | Ask HN: How unsafe are old devices? | gaming | 54.74 | 10.0 | 2.0 | 4.5 | 3.6 | 4.51 | 4.6 | 4.88 | 1 | `hackernews` |
+| 36 | [开源]防工作上头的 macOS 休息提醒：且徐行 | devtools | 54.61 | 7.58 | 2.0 | 4.5 | 4.5 | 4.11 | 4.7 | 4.88 | 1 | `v2ex` |
+| 37 | [Done! - Happy Productivity] Seems good but subscription vs one tim... | general | 54.13 | 7.12 | 2.8 | 2.7 | 4.9 | 3.9 | 4.1 | 6.53 | 1 | `app_store` |
+| 38 | sea of sorrow 这个游戏怎么样 | productivity | 54.12 | 5.91 | 2.0 | 2.7 | 4.0 | 3.9 | 4.8 | 5.33 | 1 | `v2ex` |
+| 39 | Ask HN: Why do nations become hostile toward one another? | general | 54.02 | 9.55 | 2.0 | 4.5 | 3.5 | 4.31 | 4.1 | 4.88 | 1 | `hackernews` |
+| 40 | Cops seize $3M in ransoms, disrupt 300 servers and domains in Akira... | ai | 53.96 | 6.34 | 2.0 | 5.4 | 4.3 | 3.9 | 4.9 | 4.65 | 1 | `hackernews` |
+| 41 | Feature request: Give users more control over 'Export as image' | devtools | 53.87 | 6.82 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `github` |
+| 42 | Ask HN: How many people do you know IRL that are smarter than you are? | general | 53.66 | 9.06 | 2.0 | 4.5 | 3.5 | 4.26 | 4.1 | 4.88 | 1 | `hackernews` |
+| 43 | [Feature]:  Windows Store -- installer Alternative | ai | 53.52 | 8.43 | 2.0 | 6.6 | 4.3 | 4.11 | 4.9 | 4.35 | 1 | `github` |
+| 44 | 春节前带娃去北京玩几天，有坑吗？ | general | 53.41 | 8.75 | 2.0 | 4.5 | 3.5 | 4.21 | 4.1 | 4.88 | 1 | `v2ex` |
+| 45 | Remove moveToSpace() and moveToSpaceForID() | productivity | 53.39 | 7.07 | 2.0 | 5.8 | 4.0 | 4.0 | 4.8 | 4.55 | 1 | `github` |
+| 46 | Vector coefficients based on similarity | devtools | 53.02 | 8.11 | 2.0 | 4.5 | 4.5 | 4.0 | 4.7 | 4.88 | 1 | `stackexchange` |
+| 47 | agent-sandbox: document reading GitHub from the sandbox | gaming | 52.91 | 7.07 | 2.0 | 6.6 | 3.6 | 3.9 | 4.6 | 4.35 | 1 | `github` |
+| 48 | [Done! - Happy Productivity] 3 stars | ai | 52.89 | 6.83 | 2.0 | 5.4 | 4.3 | 3.9 | 4.9 | 4.65 | 1 | `app_store` |
+| 49 | Feature Request: Colorize and icons for types of events in event vi... | devtools | 52.77 | 7.91 | 2.0 | 6.3 | 4.5 | 4.11 | 4.7 | 4.42 | 1 | `github` |
+| 50 | 天冷，想要居家健身，求推荐器械 | general | 52.53 | 7.58 | 2.0 | 4.5 | 3.5 | 4.14 | 4.1 | 4.88 | 1 | `v2ex` |
 
 ## All dimensions
 
@@ -76,11 +76,17 @@
 
 ## Evidence detail
 
+### App Request: PubCraft – An Open-Source Microsoft Publisher Alternative
+
+1 signals across github. Top keywords: pubcraft, artcraft, request, open, source. Need-confidence=0.81.
+
+- [github] App Request: PubCraft – An Open-Source Microsoft Publisher Alternative (score=7, comments=5) — https://github.com/storytold/artcraft/issues/2885
+
 ### Ask HN: Why doesn't Anthropic ship a software factory?
 
 1 signals across hackernews. Top keywords: factory, why, doesn, anthropic, own. Need-confidence=0.73.
 
-- [hackernews] Ask HN: Why doesn't Anthropic ship a software factory? (score=107, comments=141) — https://news.ycombinator.com/item?id=50859956
+- [hackernews] Ask HN: Why doesn't Anthropic ship a software factory? (score=109, comments=141) — https://news.ycombinator.com/item?id=50859956
 
 ### GapFinder AI: I wish there was a daily digest of unmet SaaS needs from social
 
@@ -100,11 +106,11 @@
 
 - [chrome_web_store] I wish there was a Chrome extension that batches LinkedIn outreach without getting banned (score=48, comments=15) — https://chromewebstore.google.com/
 
-### [送码][macOS] iShot 又要续订阅了，自己做了个截图录屏工具 PokoShot：一个 App 替代 iShot + Snipaste + Screen Studio
+### Tracking: Review and re-review queue for Dave
 
-1 signals across v2ex. Top keywords: pokoshot, ishot, 送码, macos, 又要续订阅了. Need-confidence=0.57.
+1 signals across github. Top keywords: review, dave, please, through, each. Need-confidence=0.81.
 
-- [v2ex] [送码][macOS] iShot 又要续订阅了，自己做了个截图录屏工具 PokoShot：一个 App 替代 iShot + Snipaste + Screen Studio (score=94, comments=94) — https://www.v2ex.com/t/1264572
+- [github] Tracking: Review and re-review queue for Dave (score=0, comments=11) — https://github.com/storytold/filmcraft/issues/6090
 
 ### Why isn't there a lightweight alternative to Jira for 5-person teams?
 
@@ -124,17 +130,17 @@
 
 - [indie_hackers] Looking for an alternative to manual competitor research before building SaaS (score=56, comments=18) — https://www.indiehackers.com/
 
-### Empty market-news item renders an empty body and a lone arrow (review B-21)
-
-1 signals across github. Top keywords: empty, market, news, item, review. Need-confidence=0.68.
-
-- [github] Empty market-news item renders an empty body and a lone arrow (review B-21) (score=0, comments=1) — https://github.com/ekallias/boersen_agent/issues/192
-
 ### I wish there was a fully offline habit tracker without accounts on Android
 
 1 signals across google_play. Top keywords: wish, there, fully, offline, habit. Need-confidence=0.96.
 
 - [google_play] I wish there was a fully offline habit tracker without accounts on Android (score=90, comments=33) — https://play.google.com/store/apps
+
+### Ask HN: Why is there no open, agent-native phone OS yet?
+
+1 signals across hackernews. Top keywords: phone, agents, use, ask, hn. Need-confidence=0.67.
+
+- [hackernews] Ask HN: Why is there no open, agent-native phone OS yet? (score=9, comments=8) — https://news.ycombinator.com/item?id=50889455
 
 ### Somebody make a Chrome extension that turns 1-star reviews into a roadmap
 
@@ -146,7 +152,7 @@
 
 1 signals across hackernews. Top keywords: sales, ama, founder, tell, hn. Need-confidence=0.59.
 
-- [hackernews] Tell HN: I Did Sales at Cursor, MongoDB, Rubrik – AMA (score=63, comments=26) — https://news.ycombinator.com/item?id=50840629
+- [hackernews] Tell HN: I Did Sales at Cursor, MongoDB, Rubrik – AMA (score=63, comments=27) — https://news.ycombinator.com/item?id=50840629
 
 ### Somebody make a family shared budget app that doesn't sell my data
 
@@ -154,44 +160,38 @@
 
 - [google_play] Somebody make a family shared budget app that doesn't sell my data (score=70, comments=22) — https://play.google.com/store/apps
 
-### stdlib: terminal module (colour, styles, size, prompts, progress)
+### Show HN: Entrpy – Social Memory for AI
 
-1 signals across github. Top keywords: terminal, stdlib, module, what, colour. Need-confidence=0.62.
+1 signals across hackernews. Top keywords: hn, entrpy, ai, memories, show. Need-confidence=0.67.
 
-- [github] stdlib: terminal module (colour, styles, size, prompts, progress) (score=0, comments=44) — https://github.com/plumlang/plumlang/pull/311
+- [hackernews] Show HN: Entrpy – Social Memory for AI (score=2, comments=0) — https://entrpy.dev/explore
 
-### Ask HN: What are your favorite niche books?
+### Ask HN: How do I stop getting dumber
 
-1 signals across hackernews. Top keywords: fiction, ask, hn, what, favorite. Need-confidence=0.53.
+1 signals across hackernews. Top keywords: how, ask, hn, stop, getting. Need-confidence=0.78.
 
-- [hackernews] Ask HN: What are your favorite niche books? (score=480, comments=522) — https://news.ycombinator.com/item?id=50865757
+- [hackernews] Ask HN: How do I stop getting dumber (score=184, comments=169) — https://news.ycombinator.com/item?id=50906074
 
-### Ask HN: Is learning a waste of time?
+### 求推荐：支持 MCP / API 访问的记账工具（给 Agent 当记账后端）
 
-1 signals across hackernews. Top keywords: time, timer, ask, hn, learning. Need-confidence=0.66.
+1 signals across v2ex. Top keywords: agent, 求推荐, 支持, mcp, api. Need-confidence=0.66.
 
-- [hackernews] Ask HN: Is learning a waste of time? (score=1036, comments=925) — https://news.ycombinator.com/item?id=50797973
+- [v2ex] 求推荐：支持 MCP / API 访问的记账工具（给 Agent 当记账后端） (score=5, comments=5) — https://www.v2ex.com/t/1265006
 
-### Ask HN: Would knowing the interview process upfront change where you apply?
+### chore: update claude-code to version 2.1.347
 
-1 signals across hackernews. Top keywords: interview, ask, some, companies, hn. Need-confidence=0.68.
+1 signals across github. Top keywords: version, claude, code, updated, update. Need-confidence=0.56.
 
-- [hackernews] Ask HN: Would knowing the interview process upfront change where you apply? (score=14, comments=19) — https://news.ycombinator.com/item?id=50869529
+- [github] chore: update claude-code to version 2.1.347 (score=0, comments=0) — https://github.com/lrittel/claude-code-nix/pull/177
 
-### GOLD AI ELITE: isolated admin, TRON, trade ledger and VIP access foundation
+### [Done! - Happy Productivity] Widget is Paid
 
-1 signals across github. Top keywords: isolated, admin, foundation, gold, ai. Need-confidence=0.69.
+1 signals across app_store. Top keywords: widget, paid, done, happy, productivity. Need-confidence=0.75.
 
-- [github] GOLD AI ELITE: isolated admin, TRON, trade ledger and VIP access foundation (score=0, comments=6) — https://github.com/Ibrahim23222/gold-bot/pull/1
+- [app_store] [Done! - Happy Productivity] Widget is Paid (score=1, comments=0) — https://apps.apple.com/app/id1058049013
 
-### 纳指回撤 17% 后，定投和一次性买入怎么选？｜老倔驴分享
+### Show HN: Shared context across Gemini, Claude, ChatGPT (web and GUI and CLI)
 
-1 signals across v2ex. Top keywords: 纳指回撤, 定投和一次性买入怎么选, 老倔驴分享, 纳指刚从高点回撤了约, 手里有笔钱. Need-confidence=0.56.
+1 signals across hackernews. Top keywords: show, hn, shared, context, across. Need-confidence=0.59.
 
-- [v2ex] 纳指回撤 17% 后，定投和一次性买入怎么选？｜老倔驴分享 (score=147, comments=147) — https://www.v2ex.com/t/1264394
-
-### Ask HN: I'm burned out
-
-1 signals across hackernews. Top keywords: don, think, ask, hn, burned. Need-confidence=0.78.
-
-- [hackernews] Ask HN: I'm burned out (score=1164, comments=659) — https://news.ycombinator.com/item?id=50808749
+- [hackernews] Show HN: Shared context across Gemini, Claude, ChatGPT (web and GUI and CLI) (score=2, comments=1) — https://sklo.app
